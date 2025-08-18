@@ -1,5 +1,6 @@
 import { Link } from "wouter";
 import { Microchip, Phone, Mail, Facebook, Linkedin, Twitter, Instagram } from "lucide-react";
+import logoUrl from "@/assets/logo.jpg";
 
 export default function Footer() {
   return (
@@ -9,9 +10,9 @@ export default function Footer() {
           <div className="col-span-2">
             <div className="flex items-center mb-6">
               <img 
-                src="@assets/Logo_1755504772158.jpg" 
+                src={logoUrl} 
                 alt="Drivi.AI Logo" 
-                className="h-8 w-auto"
+                className="h-8 w-auto object-contain"
               />
               <span className="ml-2 text-2xl font-bold">Drivi.AI</span>
             </div>

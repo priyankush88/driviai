@@ -2,6 +2,7 @@ import { useState } from "react";
 import { Link, useLocation } from "wouter";
 import { Menu, X, Microchip } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import logoUrl from "@/assets/logo.jpg";
 
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
@@ -25,9 +26,9 @@ export default function Navigation() {
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
               <img 
-                src="@assets/Logo_1755504772158.jpg" 
+                src={logoUrl} 
                 alt="Drivi.AI Logo" 
-                className="h-12 w-auto"
+                className="h-12 w-auto object-contain"
               />
               <span className="ml-3 text-2xl font-bold drivi-gradient-text">Drivi.AI</span>
             </Link>

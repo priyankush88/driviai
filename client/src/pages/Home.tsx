@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { Rocket, Calendar, Phone, Target, Users, Clock } from "lucide-react";
+import { Rocket, Calendar, Phone, Target, Users, Clock, Microchip, Brain } from "lucide-react";
 import AnimatedChip from "@/components/ui/animated-chip";
 
 export default function Home() {
@@ -51,11 +51,13 @@ export default function Home() {
             <div className="relative">
               {/* Main technology visualization with AI chips */}
               <div className="relative bg-gradient-to-r from-blue-700 to-purple-700 rounded-2xl p-8 chip-glow border-4 border-blue-800">
-                <img 
-                  src="@assets/generated_images/Advanced_processor_chip_closeup_3729d5c4.png" 
-                  alt="Advanced AI Processor Technology" 
-                  className="rounded-xl shadow-2xl w-full h-auto object-cover"
-                />
+                <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl shadow-2xl w-full h-64 flex items-center justify-center">
+                  <div className="text-center text-white">
+                    <Microchip className="h-20 w-20 mx-auto mb-4 text-blue-200" />
+                    <h3 className="text-2xl font-bold">AI Processor Technology</h3>
+                    <p className="text-blue-200">Advanced Computing Power</p>
+                  </div>
+                </div>
                 
                 {/* Floating AI chip elements */}
                 <div className="absolute -top-6 -right-6">
@@ -68,18 +70,14 @@ export default function Home() {
                   <AnimatedChip variant="primary" animation="pulse" icon="brain" size="md" />
                 </div>
                 <div className="absolute bottom-1/4 -left-8">
-                  <img 
-                    src="@assets/generated_images/AI_chip_technology_illustration_247d5911.png" 
-                    alt="AI Chip" 
-                    className="w-16 h-16 rounded-full animate-float chip-glow"
-                  />
+                  <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full animate-float chip-glow flex items-center justify-center">
+                    <Microchip className="h-8 w-8 text-white" />
+                  </div>
                 </div>
                 <div className="absolute top-1/2 right-0 transform translate-x-1/2">
-                  <img 
-                    src="@assets/generated_images/AI_neural_network_brain_1d7c5169.png" 
-                    alt="AI Neural Network" 
-                    className="w-20 h-20 rounded-full animate-pulse-slow chip-glow"
-                  />
+                  <div className="w-20 h-20 bg-gradient-to-r from-orange-500 to-red-500 rounded-full animate-pulse chip-glow flex items-center justify-center">
+                    <Brain className="h-10 w-10 text-white" />
+                  </div>
                 </div>
               </div>
             </div>
