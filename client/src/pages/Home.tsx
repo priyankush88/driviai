@@ -17,9 +17,14 @@ export default function Home() {
                 <span className="drivi-gradient-text block">IT Solutions</span>
                 <span className="text-gray-900 dark:text-gray-100 font-black">for Growing Businesses</span>
               </h1>
-              <p className="text-xl text-gray-900 dark:text-gray-100 leading-relaxed font-semibold">
-                Transform your business with smart IT solutions and AI automation. We help small and medium businesses grow through innovative web design, billing software, inventory management, and 24/7 AI-powered support.
-              </p>
+              <div className="bg-orange-100 dark:bg-orange-900 border-2 border-orange-500 p-6 rounded-lg">
+                <p className="text-lg text-gray-900 dark:text-gray-100 leading-relaxed font-semibold">
+                  Transform your business with smart IT solutions and AI automation. We help small and medium businesses grow through innovative web design, billing software, inventory management, and 24/7 AI-powered support.
+                </p>
+                <p className="text-base text-gray-700 dark:text-gray-300 mt-4 italic">
+                  Just insert 'reasonable budget' word in this section, else follow the below write up and take inputs from here.
+                </p>
+              </div>
               <div className="flex flex-col gap-4 w-full max-w-md">
                 <Link href="/contact" className="w-full">
                   <Button className="drivi-gradient-button text-lg px-6 py-4 w-full">
@@ -72,6 +77,40 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Growth Catalyst Section */}
+      <section className="drivi-section-light py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
+              "Not just an IT Startup, a <span className="text-drivi-orange">Growth Catalyst</span>."
+            </h2>
+          </div>
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="space-y-6">
+              <p className="text-lg text-gray-900 dark:text-gray-100">
+                At <span className="font-bold text-drivi-blue">Drivi.AI</span>, we help businesses grow faster than they ever imagined – by transforming their IT landscape with <span className="font-bold text-drivi-orange">AI-powered solutions</span>, digital innovation, and consultative expertise.
+              </p>
+              <p className="text-lg text-gray-900 dark:text-gray-100">
+                We go <span className="font-bold">beyond technology delivery</span> – becoming a <span className="font-bold text-drivi-orange">true partner in business growth</span>. From building smart, AI-driven websites to optimizing operations, payments, customer engagement, and marketing, our solutions are designed to <span className="font-bold">scale your business at lightning speed</span> – all at a <span className="font-bold text-drivi-blue">budget-friendly approach</span> that ensures maximum ROI.
+              </p>
+            </div>
+            <div className="bg-drivi-blue text-white p-8 rounded-2xl shadow-xl">
+              <h3 className="text-2xl font-bold mb-6">Business Services Priority</h3>
+              <div className="space-y-4">
+                <div className="flex items-center">
+                  <div className="w-8 h-8 bg-drivi-orange rounded-full flex items-center justify-center text-white font-bold mr-4">1</div>
+                  <span className="text-lg">AI-Consulting</span>
+                </div>
+                <div className="flex items-center">
+                  <div className="w-8 h-8 bg-drivi-orange rounded-full flex items-center justify-center text-white font-bold mr-4">2</div>
+                  <span className="text-lg">Customized Solution for your Business to Grow</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Quick Stats Section */}
       <section className="drivi-section-dark py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -100,27 +139,96 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Comparison Table Section */}
+      <section className="drivi-section-light py-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
+              Drivi.AI vs <span className="text-red-600">Traditional IT Vendors</span>
+            </h2>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full bg-white dark:bg-gray-800 rounded-2xl shadow-2xl">
+              <thead>
+                <tr className="bg-drivi-blue text-white">
+                  <th className="px-6 py-4 text-left font-bold">Feature / Metric</th>
+                  <th className="px-6 py-4 text-center font-bold">Drivi.AI ✅</th>
+                  <th className="px-6 py-4 text-center font-bold">Typical Competitors ❌</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-gray-200 dark:divide-gray-700">
+                <tr>
+                  <td className="px-6 py-4 font-semibold">Site Response Time</td>
+                  <td className="px-6 py-4 text-center text-green-600 font-bold">Superfast ⚡ – response in milliseconds</td>
+                  <td className="px-6 py-4 text-center text-red-600">Noticeable lag – seconds of delay</td>
+                </tr>
+                <tr className="bg-gray-50 dark:bg-gray-900">
+                  <td className="px-6 py-4 font-semibold">Site Uptime</td>
+                  <td className="px-6 py-4 text-center text-green-600 font-bold">99.9% uptime – virtually always live ✅</td>
+                  <td className="px-6 py-4 text-center text-red-600">Frequent downtimes & maintenance breaks</td>
+                </tr>
+                <tr>
+                  <td className="px-6 py-4 font-semibold">AI-Powered Optimization</td>
+                  <td className="px-6 py-4 text-center text-green-600 font-bold">Built-in chatbots, automation, analytics, personalization</td>
+                  <td className="px-6 py-4 text-center text-red-600">Mostly static websites with limited intelligence</td>
+                </tr>
+                <tr className="bg-gray-50 dark:bg-gray-900">
+                  <td className="px-6 py-4 font-semibold">Launch Speed</td>
+                  <td className="px-6 py-4 text-center text-green-600 font-bold">Go live in days (fastest market turnaround)</td>
+                  <td className="px-6 py-4 text-center text-red-600">Weeks to months for delivery</td>
+                </tr>
+                <tr>
+                  <td className="px-6 py-4 font-semibold">Pricing</td>
+                  <td className="px-6 py-4 text-center text-green-600 font-bold">Transparent & budget-friendly</td>
+                  <td className="px-6 py-4 text-center text-red-600">High upfront costs, hidden charges</td>
+                </tr>
+                <tr className="bg-gray-50 dark:bg-gray-900">
+                  <td className="px-6 py-4 font-semibold">Support & Consulting</td>
+                  <td className="px-6 py-4 text-center text-green-600 font-bold">End-to-end consultative approach – beyond IT</td>
+                  <td className="px-6 py-4 text-center text-red-600">Limited to tech delivery, no growth guidance</td>
+                </tr>
+                <tr>
+                  <td className="px-6 py-4 font-semibold">Scalability</td>
+                  <td className="px-6 py-4 text-center text-green-600 font-bold">Cloud-ready, future-proof</td>
+                  <td className="px-6 py-4 text-center text-red-600">Requires costly upgrades later</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="text-center mt-8">
+            <p className="text-lg font-bold text-drivi-blue">
+              Punchline Under the Table: "With Drivi.AI, you don't just get a website – you get a lightning-fast, always-on, AI-powered growth partner."
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Call to Action Section */}
       <section className="drivi-section-light py-20">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
-            Ready to Transform Your <span className="text-drivi-orange font-black">Business?</span>
+            Ready to Work with <span className="text-drivi-orange font-black">Ram & Team?</span>
           </h2>
           <p className="text-xl text-gray-900 dark:text-gray-100 mb-8 max-w-2xl mx-auto font-semibold">
-            Join 100+ successful businesses who have already experienced explosive growth with our AI-powered solutions.
+            Get a personal consultation with our founder and see how we can transform your business.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link href="/contact">
-              <Button className="drivi-gradient-button-orange text-lg px-10 py-4">
+              <Button className="drivi-gradient-button text-lg px-10 py-4">
                 <Phone className="mr-2 h-5 w-5" />
-                Call Now: 8390388389
+                Schedule Call with Ram
               </Button>
             </Link>
             <Link href="/testimonials">
-              <Button variant="outline" className="border-2 border-drivi-blue text-drivi-blue hover:bg-drivi-blue hover:text-white text-lg px-10 py-4 transition-all duration-300">
-                See Success Stories
+              <Button variant="outline" className="border-2 border-drivi-orange text-drivi-orange hover:bg-drivi-orange hover:text-white text-lg px-10 py-4 transition-all duration-300">
+                See What Clients Say
               </Button>
             </Link>
+          </div>
+          <div className="mt-8">
+            <p className="text-lg text-gray-900 dark:text-gray-100 font-semibold">
+              Ready to work with Drivi.AI?
+            </p>
           </div>
         </div>
       </section>

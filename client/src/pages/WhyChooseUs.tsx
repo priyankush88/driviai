@@ -58,11 +58,24 @@ export default function WhyChooseUs() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
             <h1 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
-              Why Choose <span className="text-drivi-orange font-black">Drivi.AI?</span>
+              Why <span className="text-drivi-orange font-black">Drivi.AI</span>
             </h1>
-            <p className="text-xl text-gray-900 dark:text-gray-100 max-w-3xl mx-auto font-semibold">
-              We're not just another IT vendor - we're your digital growth partner
-            </p>
+            <div className="text-left max-w-4xl mx-auto space-y-6">
+              <p className="text-lg font-semibold italic text-gray-800 dark:text-gray-200">
+                Mission: Helping businesses grow with smart IT & AI solutions
+              </p>
+              <p className="text-lg text-gray-900 dark:text-gray-100">
+                We are an AI-enabled IT services and consulting company that helps businesses grow by designing intelligent, customized websites.
+              </p>
+              <p className="text-lg text-gray-900 dark:text-gray-100">
+                Instead of just creating a digital presence, we understand each client's pain points and build smart solutions — from automation to customer engagement — making technology a true enabler for their growth.
+              </p>
+              <div className="bg-yellow-100 dark:bg-yellow-900 border-l-4 border-yellow-500 p-6 rounded-lg">
+                <p className="text-lg font-bold text-gray-900 dark:text-white">
+                  Limited Time Offer: Get your first prototype website absolutely free! Pay only when you love it!
+                </p>
+              </div>
+            </div>
           </div>
 
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
