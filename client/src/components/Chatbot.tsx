@@ -145,7 +145,7 @@ export default function Chatbot() {
           )}
           <Button
             onClick={() => setIsOpen(!isOpen)}
-            className="w-16 h-16 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 hover:from-purple-600 hover:via-pink-600 hover:to-red-600 shadow-2xl hover:shadow-3xl transition-all duration-300 text-white border-2 border-white p-2"
+            className="chatbot-button w-16 h-16 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 hover:from-purple-600 hover:via-pink-600 hover:to-red-600 shadow-2xl hover:shadow-3xl transition-all duration-300 text-white border-2 border-white p-2 touch-manipulation"
           >
             {isOpen ? (
               <X className="h-7 w-7" />
@@ -162,7 +162,7 @@ export default function Chatbot() {
 
       {/* Chatbot Window */}
       {isOpen && (
-        <div className="fixed bottom-24 right-6 w-80 h-96 z-40 animate-in slide-in-from-bottom-5 duration-300">
+        <div className="fixed bottom-24 right-2 sm:right-6 w-[90vw] sm:w-80 max-w-sm h-96 z-40 animate-in slide-in-from-bottom-5 duration-300">
           <Card className="h-full flex flex-col shadow-2xl border-2 border-purple-500">
             <CardHeader className="bg-gradient-to-r from-purple-600 via-pink-600 to-red-600 text-white p-4 rounded-t-lg">
               <div className="flex items-center space-x-3">

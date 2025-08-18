@@ -62,7 +62,7 @@ export default function Navigation() {
               variant="ghost"
               size="sm"
               onClick={toggleMenu}
-              className="text-drivi-blue"
+              className="text-drivi-blue touch-manipulation min-h-[44px] min-w-[44px]"
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </Button>
@@ -78,14 +78,14 @@ export default function Navigation() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="block text-white hover:text-drivi-orange py-2 font-medium transition-colors duration-300"
+                className="block text-white hover:text-drivi-orange py-3 font-medium transition-colors duration-300 min-h-[44px] touch-manipulation"
                 onClick={() => setIsOpen(false)}
               >
                 {link.label}
               </Link>
             ))}
             <Link href="/contact" className="block pt-4" onClick={() => setIsOpen(false)}>
-              <Button className="drivi-gradient-button-orange w-full">
+              <Button className="drivi-gradient-button-orange w-full min-h-[44px] touch-manipulation">
                 Contact Us
               </Button>
             </Link>

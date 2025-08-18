@@ -178,3 +178,107 @@
     transform: translateY(-20px); 
   }
 }
+
+/* Mobile Optimizations */
+@media (max-width: 768px) {
+  /* Touch target optimization */
+  button, a, input, select, textarea {
+    min-height: 44px;
+    min-width: 44px;
+  }
+  
+  /* Prevent zoom on input focus */
+  input, select, textarea {
+    font-size: 16px;
+  }
+  
+  /* Mobile-friendly scrolling */
+  * {
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Optimize text rendering */
+  body {
+    -webkit-text-size-adjust: 100%;
+    -ms-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+  
+  /* iOS specific fixes */
+  .drivi-gradient-button,
+  .drivi-gradient-button-orange {
+    -webkit-appearance: none;
+    border-radius: 8px;
+  }
+  
+  /* Android specific fixes */
+  input[type="text"], 
+  input[type="email"], 
+  input[type="tel"],
+  textarea {
+    -webkit-appearance: none;
+    border-radius: 4px;
+  }
+}
+
+/* iOS Safari specific fixes */
+@supports (-webkit-appearance: none) {
+  .chatbot-button {
+    -webkit-transform: translateZ(0);
+    transform: translateZ(0);
+  }
+}
+
+/* Android Chrome specific fixes */
+@media screen and (-webkit-min-device-pixel-ratio: 2) {
+  .golden-glow {
+    will-change: transform;
+  }
+}
+
+/* Mobile responsive table fixes */
+@media (max-width: 768px) {
+  table {
+    font-size: 14px;
+  }
+  
+  .table-responsive {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  
+  /* Mobile hero section adjustments */
+  .hero-section h1 {
+    font-size: 2rem !important;
+    line-height: 1.2;
+  }
+  
+  .hero-section p {
+    font-size: 1rem !important;
+  }
+  
+  /* Button spacing for mobile */
+  .mobile-button-stack {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  
+  .mobile-button-stack .btn {
+    width: 100%;
+  }
+}
+
+/* iOS PWA specific styles */
+@media (display-mode: standalone) {
+  body {
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+  }
+}
+
+/* Fix for iOS Safari bottom bar */
+@supports (padding-bottom: env(safe-area-inset-bottom)) {
+  .fixed-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
