@@ -13,7 +13,7 @@ export default function Navigation() {
   const navLinks = [
     { href: "/", label: "Home" },
     { href: "/services", label: "Services" },
-    { href: "/why-choose-us", label: "Why Choose Us" },
+    { href: "/why-choose-us", label: "Why Drivi.AI" },
     { href: "/about", label: "About" },
     { href: "/testimonials", label: "Testimonials" },
     { href: "/faq", label: "FAQ" },
