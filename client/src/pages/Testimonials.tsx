@@ -6,61 +6,61 @@ import { Link } from "wouter";
 export default function Testimonials() {
   const testimonials = [
     {
-      name: "Anirban Chatterjee",
-      business: "Owner, Spice Garden Restaurant",
+      name: "অনির্বাণ চট্টোপাধ্যায় (Anirban Chattopadhyay)",
+      business: "Owner, Spice Garden Restaurant, Kolkata",
       initials: "AC",
       rating: 5,
-      quote: "Drivi.AI's billing software increased our efficiency by 70%. The AI chatbot handles customer queries 24/7, and our online orders have tripled!",
+      quote: "Drivi.AI এর billing software আমাদের efficiency 70% বাড়িয়েছে। AI chatbot 24/7 customer queries handle করে, আর আমাদের online orders তিনগুণ হয়েছে!",
       result: "Revenue increased by 300% in 6 months",
       bgColor: "bg-drivi-blue",
       borderColor: "border-drivi-blue"
     },
     {
-      name: "Priya Banerjee",
-      business: "Director, Fashion Junction",
+      name: "প্রিয়া বন্দ্যোপাধ্যায় (Priya Bandyopadhyay)",
+      business: "Director, Fashion Junction, Siliguri",
       initials: "PB",
       rating: 5,
-      quote: "The inventory management system saved us from stockouts during festivals. Real-time analytics helped us make better purchasing decisions.",
+      quote: "তাদের inventory management system উৎসবের সময় stock shortage থেকে আমাদের বাঁচিয়েছে। Real-time analytics দিয়ে আরো ভালো purchasing decisions নিতে পারছি।",
       result: "Inventory efficiency improved by 85%",
       bgColor: "bg-drivi-orange",
       borderColor: "border-drivi-orange"
     },
     {
-      name: "Souvik Das",
-      business: "CEO, TechCare Solutions",
+      name: "সৌভিক দাস (Souvik Das)",
+      business: "CEO, TechCare Solutions, Durgapur",
       initials: "SD",
       rating: 5,
-      quote: "Ram delivered our website prototype in exactly 48 hours as promised. The AI automation has streamlined our entire customer onboarding process.",
+      quote: "রাম সাহেব ঠিক 48 ঘন্টায় আমাদের website prototype deliver করেছিলেন। AI automation আমাদের পুরো customer onboarding process streamline করে দিয়েছে।",
       result: "Customer acquisition cost reduced by 60%",
       bgColor: "bg-drivi-light-blue",
       borderColor: "border-drivi-light-blue"
     },
     {
-      name: "Ruma Ghosh",
-      business: "Founder, Ayurvedic Wellness",
+      name: "রুমা ঘোষ (Ruma Ghosh)",
+      business: "Founder, Ayurvedic Wellness, Howrah",
       initials: "RG",
       rating: 5,
-      quote: "The e-commerce website they built has opened new markets for us. Social media integration brings customers directly from Instagram and Facebook.",
+      quote: "যে e-commerce website বানিয়ে দিয়েছে সেটা আমাদের জন্য নতুন market খুলে দিয়েছে। Instagram আর Facebook থেকে direct customers আসছে।",
       result: "Online sales now 40% of total revenue",
       bgColor: "bg-green-500",
       borderColor: "border-green-500"
     },
     {
-      name: "Amit Mukherjee",
-      business: "Owner, Digital Print Hub",
+      name: "অমিত মুখার্জী (Amit Mukhopadhyay)",
+      business: "Owner, Digital Print Hub, Asansol",
       initials: "AM",
       rating: 5,
-      quote: "24/7 support is a game-changer. Whenever we face any issue, their AI chatbot provides instant solutions, and complex problems are resolved within hours.",
+      quote: "24/7 support সত্যিই game-changer। যখনই কোন সমস্যা হয়, তাদের AI chatbot instant solution দেয় আর complex problems ঘন্টার মধ্যে সমাধান হয়ে যায়।",
       result: "Zero downtime for 12 months straight",
       bgColor: "bg-purple-500",
       borderColor: "border-purple-500"
     },
     {
-      name: "Niladri Sarkar",
-      business: "MD, Eco Furniture Co.",
+      name: "নীলাদ্রি সরকার (Niladri Sarkar)",
+      business: "MD, Eco Furniture Co., Malda",
       initials: "NS",
       rating: 5,
-      quote: "Their customized solution perfectly fits our furniture business. The smart booking system and payment integration made customer experience seamless.",
+      quote: "আমাদের furniture business এর জন্য একদম perfect customized solution দিয়েছে। Smart booking system আর payment integration customer experience কে seamless করে দিয়েছে।",
       result: "Customer satisfaction score: 98%",
       bgColor: "bg-yellow-500",
       borderColor: "border-yellow-500"
@@ -73,10 +73,10 @@ export default function Testimonials() {
       <section className="drivi-section-light py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold text-drivi-blue mb-6">
-              Client <span className="text-drivi-orange">Success Stories</span>
+            <h1 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
+              Client <span className="text-drivi-orange font-black">Success Stories</span>
             </h1>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-900 dark:text-gray-100 max-w-3xl mx-auto font-semibold">
               Real businesses, real results - see how Drivi.AI has transformed operations across Bengal
             </p>
           </div>
@@ -90,8 +90,8 @@ export default function Testimonials() {
                       {testimonial.initials}
                     </div>
                     <div className="ml-4">
-                      <h4 className="font-bold text-drivi-blue">{testimonial.name}</h4>
-                      <p className="text-sm text-gray-600">{testimonial.business}</p>
+                      <h4 className="font-black text-drivi-blue text-lg">{testimonial.name}</h4>
+                      <p className="text-sm text-gray-900 dark:text-gray-100 font-semibold">{testimonial.business}</p>
                     </div>
                   </div>
                   <div className="flex text-drivi-orange mb-4">
@@ -101,10 +101,10 @@ export default function Testimonials() {
                   </div>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 italic mb-4">
+                  <p className="text-gray-900 dark:text-gray-100 italic mb-4 font-medium text-lg">
                     "{testimonial.quote}"
                   </p>
-                  <div className="text-sm text-drivi-blue font-semibold bg-blue-50 p-3 rounded-lg">
+                  <div className="text-sm text-drivi-blue font-bold bg-blue-100 dark:bg-blue-900 p-3 rounded-lg border-2 border-blue-200 dark:border-blue-700">
                     <TrendingUp className="h-4 w-4 inline mr-2" />
                     {testimonial.result}
                   </div>

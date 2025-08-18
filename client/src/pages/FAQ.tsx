@@ -69,10 +69,10 @@ export default function FAQ() {
       <section className="drivi-section-dark py-20">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              Frequently Asked <span className="text-drivi-orange">Questions</span>
+            <h1 className="text-4xl md:text-5xl font-black text-white mb-6">
+              Frequently Asked <span className="text-drivi-orange font-black">Questions</span>
             </h1>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-100 max-w-3xl mx-auto font-semibold">
               Addressing common concerns about digital transformation for small businesses
             </p>
           </div>
@@ -85,7 +85,7 @@ export default function FAQ() {
                     className="flex justify-between items-center cursor-pointer"
                     onClick={() => toggleItem(index)}
                   >
-                    <h3 className="text-xl font-bold text-drivi-blue pr-4">{item.question}</h3>
+                    <h3 className="text-xl font-black text-drivi-blue pr-4">{item.question}</h3>
                     {openItems.includes(index) ? (
                       <ChevronUp className="h-6 w-6 text-drivi-orange flex-shrink-0" />
                     ) : (
@@ -93,7 +93,7 @@ export default function FAQ() {
                     )}
                   </div>
                   {openItems.includes(index) && (
-                    <div className="mt-4 text-gray-600 leading-relaxed">
+                    <div className="mt-4 text-gray-900 dark:text-gray-100 leading-relaxed font-medium">
                       {item.answer}
                     </div>
                   )}

@@ -4,24 +4,24 @@
 @tailwind utilities;
 
 :root {
-  --background: hsl(0, 0%, 100%);
-  --foreground: hsl(224, 71%, 4%);
+  --background: hsl(0, 0%, 98%);
+  --foreground: hsl(220, 100%, 8%);
   --card: hsl(0, 0%, 100%);
-  --card-foreground: hsl(224, 71%, 4%);
+  --card-foreground: hsl(220, 100%, 8%);
   --popover: hsl(0, 0%, 100%);
-  --popover-foreground: hsl(224, 71%, 4%);
+  --popover-foreground: hsl(220, 100%, 8%);
   --primary: hsl(221, 83%, 53%);
   --primary-foreground: hsl(0, 0%, 100%);
-  --secondary: hsl(210, 40%, 98%);
-  --secondary-foreground: hsl(222, 47%, 11%);
-  --muted: hsl(210, 40%, 98%);
-  --muted-foreground: hsl(215, 16%, 47%);
-  --accent: hsl(210, 40%, 98%);
-  --accent-foreground: hsl(222, 47%, 11%);
+  --secondary: hsl(210, 40%, 95%);
+  --secondary-foreground: hsl(220, 100%, 8%);
+  --muted: hsl(210, 40%, 95%);
+  --muted-foreground: hsl(215, 16%, 35%);
+  --accent: hsl(210, 40%, 95%);
+  --accent-foreground: hsl(220, 100%, 8%);
   --destructive: hsl(0, 84%, 60%);
   --destructive-foreground: hsl(0, 0%, 100%);
-  --border: hsl(214, 32%, 91%);
-  --input: hsl(214, 32%, 91%);
+  --border: hsl(214, 32%, 85%);
+  --input: hsl(214, 32%, 90%);
   --ring: hsl(221, 83%, 53%);
   --chart-1: hsl(221, 83%, 53%);
   --chart-2: hsl(212, 95%, 68%);
@@ -29,37 +29,37 @@
   --chart-4: hsl(210, 98%, 78%);
   --chart-5: hsl(212, 97%, 87%);
   
-  /* Drivi.AI Custom Colors */
-  --drivi-blue: hsl(221, 83%, 53%);
-  --drivi-orange: hsl(24, 95%, 53%);
-  --drivi-light-blue: hsl(212, 95%, 68%);
-  --drivi-dark: hsl(222, 84%, 5%);
-  --drivi-gradient-blue: linear-gradient(135deg, hsl(221, 83%, 53%), hsl(212, 95%, 68%));
-  --drivi-gradient-orange: linear-gradient(135deg, hsl(24, 95%, 53%), hsl(14, 86%, 42%));
+  /* Drivi.AI Custom Colors - Enhanced Contrast */
+  --drivi-blue: hsl(221, 100%, 45%);
+  --drivi-orange: hsl(24, 100%, 50%);
+  --drivi-light-blue: hsl(212, 95%, 60%);
+  --drivi-dark: hsl(220, 100%, 3%);
+  --drivi-gradient-blue: linear-gradient(135deg, hsl(221, 100%, 45%), hsl(212, 95%, 60%));
+  --drivi-gradient-orange: linear-gradient(135deg, hsl(24, 100%, 50%), hsl(14, 100%, 40%));
   
   --font-sans: 'Inter', sans-serif;
   --radius: 0.75rem;
 }
 
 .dark {
-  --background: hsl(224, 71%, 4%);
-  --foreground: hsl(213, 31%, 91%);
-  --card: hsl(224, 71%, 4%);
-  --card-foreground: hsl(213, 31%, 91%);
-  --popover: hsl(224, 71%, 4%);
-  --popover-foreground: hsl(213, 31%, 91%);
+  --background: hsl(220, 100%, 3%);
+  --foreground: hsl(0, 0%, 98%);
+  --card: hsl(220, 100%, 5%);
+  --card-foreground: hsl(0, 0%, 98%);
+  --popover: hsl(220, 100%, 5%);
+  --popover-foreground: hsl(0, 0%, 98%);
   --primary: hsl(212, 95%, 68%);
-  --primary-foreground: hsl(222, 84%, 5%);
-  --secondary: hsl(222, 84%, 5%);
-  --secondary-foreground: hsl(213, 31%, 91%);
-  --muted: hsl(223, 47%, 11%);
-  --muted-foreground: hsl(215, 16%, 57%);
-  --accent: hsl(223, 47%, 11%);
-  --accent-foreground: hsl(213, 31%, 91%);
-  --destructive: hsl(0, 63%, 31%);
-  --destructive-foreground: hsl(213, 31%, 91%);
-  --border: hsl(223, 47%, 11%);
-  --input: hsl(223, 47%, 11%);
+  --primary-foreground: hsl(220, 100%, 3%);
+  --secondary: hsl(220, 100%, 8%);
+  --secondary-foreground: hsl(0, 0%, 98%);
+  --muted: hsl(220, 50%, 12%);
+  --muted-foreground: hsl(215, 16%, 70%);
+  --accent: hsl(220, 50%, 12%);
+  --accent-foreground: hsl(0, 0%, 98%);
+  --destructive: hsl(0, 84%, 60%);
+  --destructive-foreground: hsl(0, 0%, 98%);
+  --border: hsl(220, 50%, 15%);
+  --input: hsl(220, 50%, 15%);
   --ring: hsl(212, 95%, 68%);
   --chart-1: hsl(212, 95%, 68%);
   --chart-2: hsl(216, 92%, 60%);
@@ -80,31 +80,39 @@
 
 @layer components {
   .drivi-gradient-text {
-    @apply bg-gradient-to-r from-blue-800 to-orange-500 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-blue-700 to-orange-600 bg-clip-text text-transparent font-bold;
   }
   
   .drivi-gradient-button {
-    @apply bg-gradient-to-r from-blue-800 to-blue-600 hover:from-blue-900 hover:to-blue-700 text-white font-semibold px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300;
+    @apply bg-gradient-to-r from-blue-700 to-blue-600 hover:from-blue-800 hover:to-blue-700 text-white font-bold px-6 py-3 rounded-lg shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 border-2 border-blue-800;
   }
   
   .drivi-gradient-button-orange {
-    @apply bg-gradient-to-r from-orange-500 to-red-500 hover:from-orange-600 hover:to-red-600 text-white font-semibold px-6 py-3 rounded-lg shadow-lg hover:shadow-xl transform hover:scale-105 transition-all duration-300;
+    @apply bg-gradient-to-r from-orange-600 to-red-600 hover:from-orange-700 hover:to-red-700 text-white font-bold px-6 py-3 rounded-lg shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300 border-2 border-orange-700;
   }
   
   .drivi-card {
-    @apply bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg hover:shadow-xl transition-all duration-300 border-t-4;
+    @apply bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-xl hover:shadow-2xl transition-all duration-300 border-t-4 border-2 border-gray-200 dark:border-gray-700;
   }
   
   .drivi-section-light {
-    @apply bg-gradient-to-br from-white to-blue-50 dark:from-gray-900 dark:to-gray-800;
+    @apply bg-gradient-to-br from-white via-blue-50 to-orange-50 dark:from-gray-900 dark:to-gray-800;
   }
   
   .drivi-section-dark {
-    @apply bg-gray-900 dark:bg-gray-950;
+    @apply bg-gradient-to-br from-gray-900 via-blue-950 to-gray-900 dark:bg-gradient-to-br dark:from-gray-950 dark:to-black;
   }
   
   .chip-glow {
-    box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+    box-shadow: 0 0 30px rgba(59, 130, 246, 0.5), 0 0 60px rgba(251, 146, 60, 0.3);
+  }
+  
+  .high-contrast-text {
+    @apply text-gray-900 dark:text-white font-semibold;
+  }
+  
+  .vibrant-border {
+    @apply border-4 border-blue-600 dark:border-blue-400;
   }
 }
 

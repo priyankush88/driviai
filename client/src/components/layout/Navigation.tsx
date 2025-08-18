@@ -19,14 +19,16 @@ export default function Navigation() {
   ];
 
   return (
-    <nav className="bg-white shadow-lg sticky top-0 z-50 border-b-4 border-drivi-orange">
+    <nav className="bg-white dark:bg-gray-900 shadow-2xl sticky top-0 z-50 border-b-4 border-drivi-orange vibrant-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-20">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
-              <div className="w-12 h-12 bg-gradient-to-r from-drivi-blue to-drivi-light-blue rounded-full flex items-center justify-center">
-                <Microchip className="h-6 w-6 text-white" />
-              </div>
+              <img 
+                src="@assets/Logo_1755504772158.jpg" 
+                alt="Drivi.AI Logo" 
+                className="h-12 w-auto"
+              />
               <span className="ml-3 text-2xl font-bold drivi-gradient-text">Drivi.AI</span>
             </Link>
           </div>
@@ -37,10 +39,10 @@ export default function Navigation() {
               <Link
                 key={link.href}
                 href={link.href}
-                className={`font-medium transition-colors duration-300 ${
+                className={`font-bold transition-colors duration-300 ${
                   location === link.href
-                    ? "text-drivi-orange"
-                    : "text-drivi-blue hover:text-drivi-orange"
+                    ? "text-drivi-orange font-extrabold"
+                    : "text-drivi-blue hover:text-drivi-orange high-contrast-text"
                 }`}
               >
                 {link.label}

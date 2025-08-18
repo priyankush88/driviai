@@ -44,10 +44,10 @@ export default function Contact() {
       <section className="drivi-section-light py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold text-drivi-blue mb-6">
-              Get Started <span className="text-drivi-orange">Today</span>
+            <h1 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
+              Get Started <span className="text-drivi-orange font-black">Today</span>
             </h1>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-900 dark:text-gray-100 max-w-3xl mx-auto font-semibold">
               Ready to transform your business? Contact us for a free consultation and prototype
             </p>
           </div>

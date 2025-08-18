@@ -11,12 +11,12 @@ export default function Home() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-8">
-              <h1 className="text-5xl md:text-6xl font-bold leading-tight">
-                <span className="text-drivi-blue">AI-Powered</span>
+              <h1 className="text-5xl md:text-6xl font-extrabold leading-tight">
+                <span className="text-drivi-blue font-black">AI-Powered</span>
                 <span className="drivi-gradient-text block">IT Solutions</span>
-                <span className="text-gray-700">for Growing Businesses</span>
+                <span className="text-gray-900 dark:text-gray-100 font-black">for Growing Businesses</span>
               </h1>
-              <p className="text-xl text-gray-600 leading-relaxed">
+              <p className="text-xl text-gray-900 dark:text-gray-100 leading-relaxed font-semibold">
                 Transform your business with smart IT solutions and AI automation. We help small and medium businesses grow through innovative web design, billing software, inventory management, and 24/7 AI-powered support.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
@@ -34,38 +34,52 @@ export default function Home() {
                 </Link>
               </div>
               <div className="flex items-center space-x-8 pt-4">
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-drivi-blue">24/7</div>
-                  <div className="text-gray-600">Support</div>
+                <div className="text-center bg-white dark:bg-gray-800 p-4 rounded-xl shadow-xl border-2 border-blue-200 dark:border-blue-600">
+                  <div className="text-3xl font-black text-drivi-blue">24/7</div>
+                  <div className="text-gray-900 dark:text-gray-100 font-bold">Support</div>
                 </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-drivi-blue">48hrs</div>
-                  <div className="text-gray-600">Prototype</div>
+                <div className="text-center bg-white dark:bg-gray-800 p-4 rounded-xl shadow-xl border-2 border-orange-200 dark:border-orange-600">
+                  <div className="text-3xl font-black text-drivi-orange">48hrs</div>
+                  <div className="text-gray-900 dark:text-gray-100 font-bold">Prototype</div>
                 </div>
-                <div className="text-center">
-                  <div className="text-3xl font-bold text-drivi-blue">100+</div>
-                  <div className="text-gray-600">Happy Clients</div>
+                <div className="text-center bg-white dark:bg-gray-800 p-4 rounded-xl shadow-xl border-2 border-blue-200 dark:border-blue-600">
+                  <div className="text-3xl font-black text-drivi-blue">100+</div>
+                  <div className="text-gray-900 dark:text-gray-100 font-bold">Happy Clients</div>
                 </div>
               </div>
             </div>
             <div className="relative">
-              {/* Main technology visualization */}
-              <div className="relative bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 chip-glow">
+              {/* Main technology visualization with AI chips */}
+              <div className="relative bg-gradient-to-r from-blue-700 to-purple-700 rounded-2xl p-8 chip-glow border-4 border-blue-800">
                 <img 
-                  src="https://images.unsplash.com/photo-1551434678-e076c223a692?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=800&h=600" 
-                  alt="Modern office with technology" 
-                  className="rounded-xl shadow-2xl w-full h-auto"
+                  src="@assets/generated_images/Advanced_processor_chip_closeup_3729d5c4.png" 
+                  alt="Advanced AI Processor Technology" 
+                  className="rounded-xl shadow-2xl w-full h-auto object-cover"
                 />
                 
                 {/* Floating AI chip elements */}
-                <div className="absolute -top-4 -right-4">
-                  <AnimatedChip variant="accent" animation="float" icon="chip" />
+                <div className="absolute -top-6 -right-6">
+                  <AnimatedChip variant="accent" animation="float" icon="chip" size="lg" />
                 </div>
-                <div className="absolute -bottom-4 -left-4">
-                  <AnimatedChip variant="secondary" animation="bounce" icon="bot" />
+                <div className="absolute -bottom-6 -left-6">
+                  <AnimatedChip variant="secondary" animation="bounce" icon="bot" size="lg" />
                 </div>
-                <div className="absolute top-1/2 -right-8">
-                  <AnimatedChip variant="primary" animation="pulse" icon="brain" size="sm" />
+                <div className="absolute top-1/4 -right-8">
+                  <AnimatedChip variant="primary" animation="pulse" icon="brain" size="md" />
+                </div>
+                <div className="absolute bottom-1/4 -left-8">
+                  <img 
+                    src="@assets/generated_images/AI_chip_technology_illustration_247d5911.png" 
+                    alt="AI Chip" 
+                    className="w-16 h-16 rounded-full animate-float chip-glow"
+                  />
+                </div>
+                <div className="absolute top-1/2 right-0 transform translate-x-1/2">
+                  <img 
+                    src="@assets/generated_images/AI_neural_network_brain_1d7c5169.png" 
+                    alt="AI Neural Network" 
+                    className="w-20 h-20 rounded-full animate-pulse-slow chip-glow"
+                  />
                 </div>
               </div>
             </div>
@@ -74,7 +88,7 @@ export default function Home() {
       </section>
 
       {/* Quick Stats Section */}
-      <section className="bg-drivi-blue py-16">
+      <section className="drivi-section-dark py-16">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid md:grid-cols-4 gap-8 text-center">
             <div className="text-white">
@@ -104,10 +118,10 @@ export default function Home() {
       {/* Call to Action Section */}
       <section className="drivi-section-light py-20">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
-          <h2 className="text-4xl md:text-5xl font-bold text-drivi-blue mb-6">
-            Ready to Transform Your <span className="text-drivi-orange">Business?</span>
+          <h2 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
+            Ready to Transform Your <span className="text-drivi-orange font-black">Business?</span>
           </h2>
-          <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+          <p className="text-xl text-gray-900 dark:text-gray-100 mb-8 max-w-2xl mx-auto font-semibold">
             Join 100+ successful businesses who have already experienced explosive growth with our AI-powered solutions.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">

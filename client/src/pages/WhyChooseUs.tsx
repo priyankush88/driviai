@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Rocket, Cog, Bot, TrendingUp, Plug, Shield, Phone } from "lucide-react";
 import { Link } from "wouter";
+import AIBackground from "@/components/ui/ai-background";
 
 export default function WhyChooseUs() {
   const differentiators = [
@@ -52,13 +53,14 @@ export default function WhyChooseUs() {
   return (
     <div>
       {/* Header Section */}
-      <section className="drivi-section-light py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="drivi-section-light py-20 relative">
+        <AIBackground />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold text-drivi-blue mb-6">
-              Why Choose <span className="text-drivi-orange">Drivi.AI?</span>
+            <h1 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
+              Why Choose <span className="text-drivi-orange font-black">Drivi.AI?</span>
             </h1>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-900 dark:text-gray-100 max-w-3xl mx-auto font-semibold">
               We're not just another IT vendor - we're your digital growth partner
             </p>
           </div>

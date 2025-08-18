@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Palette, Receipt, Package, Brain, Check, Phone } from "lucide-react";
 import { Link } from "wouter";
+import AIBackground from "@/components/ui/ai-background";
 
 export default function Services() {
   const services = [
@@ -46,13 +47,14 @@ export default function Services() {
   return (
     <div>
       {/* Header Section */}
-      <section className="drivi-section-dark py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="drivi-section-dark py-20 relative">
+        <AIBackground />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              Our <span className="text-drivi-orange">Services</span>
+            <h1 className="text-4xl md:text-5xl font-black text-white mb-6">
+              Our <span className="text-drivi-orange font-black">Services</span>
             </h1>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-100 max-w-3xl mx-auto font-semibold">
               Comprehensive AI-powered IT solutions designed to accelerate your business growth
             </p>
           </div>
@@ -69,11 +71,11 @@ export default function Services() {
                   <div className={`${service.iconBg} rounded-full w-16 h-16 flex items-center justify-center mb-6 text-white`}>
                     {service.icon}
                   </div>
-                  <CardTitle className="text-2xl font-bold text-drivi-blue">{service.title}</CardTitle>
+                  <CardTitle className="text-2xl font-black text-drivi-blue">{service.title}</CardTitle>
                 </CardHeader>
                 <CardContent>
-                  <p className="text-gray-600 mb-6">{service.description}</p>
-                  <ul className="text-sm text-gray-600 space-y-2">
+                  <p className="text-gray-900 dark:text-gray-100 mb-6 font-medium">{service.description}</p>
+                  <ul className="text-sm text-gray-900 dark:text-gray-100 space-y-2 font-medium">
                     {service.features.map((feature, featureIndex) => (
                       <li key={featureIndex} className="flex items-center">
                         <Check className="h-4 w-4 text-drivi-orange mr-2" />

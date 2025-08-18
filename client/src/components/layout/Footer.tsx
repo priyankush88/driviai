@@ -8,9 +8,11 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-8">
           <div className="col-span-2">
             <div className="flex items-center mb-6">
-              <div className="w-8 h-8 bg-gradient-to-r from-drivi-blue to-drivi-light-blue rounded-full flex items-center justify-center">
-                <Microchip className="h-4 w-4 text-white" />
-              </div>
+              <img 
+                src="@assets/Logo_1755504772158.jpg" 
+                alt="Drivi.AI Logo" 
+                className="h-8 w-auto"
+              />
               <span className="ml-2 text-2xl font-bold">Drivi.AI</span>
             </div>
             <p className="text-gray-300 mb-6 max-w-lg">

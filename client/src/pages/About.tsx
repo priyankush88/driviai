@@ -3,6 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Mail, Phone, Award, Users, Lightbulb, GraduationCap } from "lucide-react";
 import { Link } from "wouter";
 import AnimatedChip from "@/components/ui/animated-chip";
+import AIBackground from "@/components/ui/ai-background";
 
 export default function About() {
   return (
@@ -11,10 +12,10 @@ export default function About() {
       <section className="drivi-section-dark py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
-              Meet Our <span className="text-drivi-orange">Founder</span>
+            <h1 className="text-4xl md:text-5xl font-black text-white mb-6">
+              Meet Our <span className="text-drivi-orange font-black">Founder</span>
             </h1>
-            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+            <p className="text-xl text-gray-100 max-w-3xl mx-auto font-semibold">
               Leading the digital transformation revolution for small and medium businesses
             </p>
           </div>
@@ -38,10 +39,10 @@ export default function About() {
             </div>
 
             <div className="text-white space-y-6">
-              <h2 className="text-4xl font-bold">Ram Kamal Roy</h2>
-              <p className="text-drivi-orange text-xl font-semibold">Founder & CEO, Drivi.AI</p>
+              <h2 className="text-4xl font-black">Ram Kamal Roy</h2>
+              <p className="text-drivi-orange text-xl font-black">Founder & CEO, Drivi.AI</p>
               
-              <div className="space-y-4 text-lg text-gray-300">
+              <div className="space-y-4 text-lg text-gray-100 font-medium">
                 <p>
                   With over a decade of experience in IT consulting and business automation, Ram Kamal Roy founded Drivi.AI with a mission to democratize AI-powered technology for small and medium businesses.
                 </p>
@@ -91,8 +92,8 @@ export default function About() {
       <section className="drivi-section-light py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="text-4xl font-bold text-drivi-blue mb-6">
-              Our <span className="text-drivi-orange">Mission & Vision</span>
+            <h2 className="text-4xl font-black text-drivi-blue mb-6">
+              Our <span className="text-drivi-orange font-black">Mission & Vision</span>
             </h2>
           </div>
 
@@ -102,8 +103,8 @@ export default function About() {
                 <div className="bg-drivi-blue rounded-full w-16 h-16 flex items-center justify-center mb-6">
                   <Lightbulb className="h-8 w-8 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-drivi-blue mb-4">Our Mission</h3>
-                <p className="text-gray-600 text-lg leading-relaxed">
+                <h3 className="text-2xl font-black text-drivi-blue mb-4">Our Mission</h3>
+                <p className="text-gray-900 dark:text-gray-100 text-lg leading-relaxed font-medium">
                   To empower small and medium businesses with AI-powered technology solutions that are accessible, affordable, and transformative. We believe every business deserves the tools to compete in the digital age.
                 </p>
               </CardContent>
@@ -114,8 +115,8 @@ export default function About() {
                 <div className="bg-drivi-orange rounded-full w-16 h-16 flex items-center justify-center mb-6">
                   <Award className="h-8 w-8 text-white" />
                 </div>
-                <h3 className="text-2xl font-bold text-drivi-blue mb-4">Our Vision</h3>
-                <p className="text-gray-600 text-lg leading-relaxed">
+                <h3 className="text-2xl font-black text-drivi-blue mb-4">Our Vision</h3>
+                <p className="text-gray-900 dark:text-gray-100 text-lg leading-relaxed font-medium">
                   To become the leading AI-powered IT solutions provider for SMBs across India, known for our lightning-fast delivery, personalized approach, and measurable business results.
                 </p>
               </CardContent>
@@ -125,8 +126,9 @@ export default function About() {
       </section>
 
       {/* Values Section */}
-      <section className="drivi-section-dark py-20">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section className="drivi-section-dark py-20 relative">
+        <AIBackground />
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
             <h2 className="text-4xl font-bold text-white mb-6">
               Our <span className="text-drivi-orange">Core Values</span>
