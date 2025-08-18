@@ -24,7 +24,7 @@ export default function About() {
             <div className="relative">
               {/* Founder Ram Kamal Roy's professional photo */}
               <div className="bg-gradient-to-br from-drivi-blue to-drivi-light-blue rounded-2xl p-8 text-center shadow-2xl">
-                <div className="w-64 h-64 mx-auto rounded-full mb-6 overflow-hidden border-4 border-white shadow-xl">
+                <div className="w-64 h-80 mx-auto rounded-2xl mb-6 overflow-hidden border-4 border-white shadow-xl">
                   <img 
                     src={founderPhoto} 
                     alt="Ram Kamal Roy - Founder & CEO of Drivi.AI" 
@@ -58,32 +58,31 @@ export default function About() {
             </div>
 
             <div className="text-white space-y-6">
-              <h2 className="text-4xl font-black">Ram Kamal Roy</h2>
-              <p className="text-drivi-orange text-xl font-black">Founder & CEO, Drivi.AI</p>
+              <h2 className="text-4xl font-black">About Our <span className="text-drivi-orange">Founder</span></h2>
               
               <div className="space-y-4 text-lg text-gray-100 font-medium">
                 <p>
-                  With over a decade of experience in IT consulting and business automation, Ram Kamal Roy founded Drivi.AI with a mission to democratize AI-powered technology for small and medium businesses.
+                  Ram Kamal Roy, Founder of Drivi.AI, is on a mission to transform the way small and medium businesses grow by harnessing the lightning speed and intelligence of AI-enabled IT solutions.
                 </p>
                 <p>
-                  His vision is simple yet powerful: Every business, regardless of size, deserves access to cutting-edge technology that can accelerate their growth and streamline operations.
+                  Hailing from Durgapur, Ram has always carried a deep passion for supporting local business communities and enabling them with world-class digital solutions. With nearly two decades of experience across leading organizations like ICICI, HSBC Technologies, Finastra, and Wipro Technologies, he has mastered the art of solving complex customer challenges by embedding AI into IT delivery models.
                 </p>
                 <p>
-                  Under his leadership, Drivi.AI has helped 100+ businesses transform their operations with innovative solutions, fastest turnaround times, and unparalleled customer support.
+                  Now, with Drivi.AI, he brings this expertise and enthusiasm to create an ecosystem where businesses don't just build websites or apps—they gain a trusted growth partner. His vision is simple yet powerful: to deliver fast, intelligent, and affordable IT solutions that unlock exponential opportunities for businesses and redefine their digital journey.
                 </p>
               </div>
 
               <div className="grid grid-cols-2 gap-6 pt-6">
                 <Card className="bg-gray-800 border-gray-700">
                   <CardContent className="p-4 text-center">
-                    <div className="text-3xl font-bold text-drivi-orange">10+</div>
+                    <div className="text-3xl font-bold text-drivi-orange">20+</div>
                     <div className="text-sm text-gray-400">Years Experience</div>
                   </CardContent>
                 </Card>
                 <Card className="bg-gray-800 border-gray-700">
                   <CardContent className="p-4 text-center">
                     <div className="text-3xl font-bold text-drivi-orange">100+</div>
-                    <div className="text-sm text-gray-400">Projects Delivered</div>
+                    <div className="text-sm text-gray-400">Businesses Helped</div>
                   </CardContent>
                 </Card>
               </div>
@@ -101,6 +100,55 @@ export default function About() {
                     Call Direct
                   </Button>
                 </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* About the Team Section */}
+      <section className="drivi-section-light py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl font-black text-drivi-blue mb-6">
+              About the <span className="text-drivi-orange font-black">Team</span>
+            </h2>
+          </div>
+          
+          <div className="bg-white dark:bg-gray-800 rounded-2xl p-8 shadow-2xl border-2 border-drivi-blue">
+            <div className="space-y-6 text-lg text-gray-900 dark:text-gray-100 leading-relaxed">
+              <p>
+                At Drivi.AI, our strength lies in our young, passionate, and energetic team of analysts, architects, developers, testers, and support specialists. United by a shared vision, we thrive on the strong essence of innovation and agility that defines Drivi.AI.
+              </p>
+              <p>
+                We don't just build IT solutions—we cultivate a culture of growth, collaboration, and customer success. Every member of our team is encouraged to challenge limits, embrace new ideas, and bring their best to the table.
+              </p>
+              <p>
+                With this drive, our team is not only solving today's business challenges but also shaping the future of digital transformation. As we continue to scale, we look forward to an era of exponential growth—for Drivi.AI, our people, and the businesses we empower.
+              </p>
+            </div>
+            
+            <div className="grid md:grid-cols-3 gap-8 mt-12">
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-blue-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Users className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-drivi-blue mb-2">Collaborative Culture</h3>
+                <p className="text-gray-700 dark:text-gray-300">United by shared vision and innovation</p>
+              </div>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-r from-orange-500 to-orange-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Lightbulb className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-drivi-orange mb-2">Innovation First</h3>
+                <p className="text-gray-700 dark:text-gray-300">Challenging limits and embracing new ideas</p>
+              </div>
+              <div className="text-center">
+                <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                  <Award className="h-8 w-8 text-white" />
+                </div>
+                <h3 className="text-xl font-bold text-green-600 mb-2">Excellence Driven</h3>
+                <p className="text-gray-700 dark:text-gray-300">Shaping the future of digital transformation</p>
               </div>
             </div>
           </div>
