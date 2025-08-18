@@ -28,7 +28,7 @@ export default function About() {
                   <img 
                     src={founderPhoto} 
                     alt="Ram Kamal Roy - Founder & CEO of Drivi.AI" 
-                    className="w-full h-full object-cover object-[center_20%]"
+                    className="w-full h-full object-cover object-[center_10%]"
                   />
                 </div>
                 <div className="text-white text-lg font-semibold mb-1">
