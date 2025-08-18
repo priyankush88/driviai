@@ -16,7 +16,7 @@ export default function Chatbot() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: 1,
-      text: "Hello! I'm Drivi.AI Assistant. How can I help you with our AI-powered IT solutions today?",
+      text: "Welcome to 24x7 Drivi Help! I'm your AI assistant ready to help with web design, billing software, inventory management, and AI consulting. How can I assist you today?",
       isBot: true,
       timestamp: new Date()
     }
@@ -135,26 +135,37 @@ export default function Chatbot() {
     <>
       {/* Chatbot Toggle Button */}
       <div className="fixed bottom-6 right-6 z-50">
-        <Button
-          onClick={() => setIsOpen(!isOpen)}
-          className="w-14 h-14 rounded-full drivi-gradient-button-orange shadow-2xl hover:shadow-3xl transition-all duration-300 animate-pulse"
-        >
-          {isOpen ? <X className="h-6 w-6" /> : <MessageCircle className="h-6 w-6" />}
-        </Button>
+        <div className="relative">
+          {/* 24x7 Label */}
+          {!isOpen && (
+            <div className="absolute -top-12 -left-8 bg-gradient-to-r from-purple-600 to-pink-600 text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg animate-bounce">
+              24x7 Drivi Help
+            </div>
+          )}
+          <Button
+            onClick={() => setIsOpen(!isOpen)}
+            className="w-16 h-16 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 hover:from-purple-600 hover:via-pink-600 hover:to-red-600 shadow-2xl hover:shadow-3xl transition-all duration-300 text-white border-2 border-white"
+          >
+            {isOpen ? <X className="h-7 w-7" /> : <MessageCircle className="h-7 w-7" />}
+          </Button>
+        </div>
       </div>
 
       {/* Chatbot Window */}
       {isOpen && (
         <div className="fixed bottom-24 right-6 w-80 h-96 z-40 animate-in slide-in-from-bottom-5 duration-300">
-          <Card className="h-full flex flex-col shadow-2xl border-2 border-drivi-blue">
-            <CardHeader className="drivi-gradient-button text-white p-4 rounded-t-lg">
-              <div className="flex items-center space-x-2">
-                <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center">
-                  <Bot className="h-5 w-5 text-drivi-blue" />
+          <Card className="h-full flex flex-col shadow-2xl border-2 border-purple-500">
+            <CardHeader className="bg-gradient-to-r from-purple-600 via-pink-600 to-red-600 text-white p-4 rounded-t-lg">
+              <div className="flex items-center space-x-3">
+                <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg">
+                  <Bot className="h-6 w-6 text-purple-600" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-sm">Drivi.AI Assistant</h3>
-                  <p className="text-xs opacity-90">Always here to help</p>
+                  <h3 className="font-bold text-sm">24x7 Drivi Help</h3>
+                  <p className="text-xs opacity-90">AI-Powered Assistant</p>
+                </div>
+                <div className="ml-auto">
+                  <div className="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
                 </div>
               </div>
             </CardHeader>
@@ -170,21 +181,21 @@ export default function Chatbot() {
                     }`}
                   >
                     {message.isBot && (
-                      <div className="w-6 h-6 bg-drivi-blue rounded-full flex items-center justify-center flex-shrink-0">
+                      <div className="w-6 h-6 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center flex-shrink-0">
                         <Bot className="h-3 w-3 text-white" />
                       </div>
                     )}
                     <div
                       className={`max-w-xs p-2 rounded-lg text-sm ${
                         message.isBot
-                          ? 'bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 border border-gray-200 dark:border-gray-700'
-                          : 'bg-drivi-orange text-white'
+                          ? 'bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 text-gray-900 dark:text-gray-100 border border-purple-200 dark:border-gray-600'
+                          : 'bg-gradient-to-r from-blue-500 to-cyan-500 text-white'
                       }`}
                     >
                       {message.text}
                     </div>
                     {!message.isBot && (
-                      <div className="w-6 h-6 bg-drivi-orange rounded-full flex items-center justify-center flex-shrink-0">
+                      <div className="w-6 h-6 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full flex items-center justify-center flex-shrink-0">
                         <User className="h-3 w-3 text-white" />
                       </div>
                     )}
@@ -193,14 +204,14 @@ export default function Chatbot() {
                 
                 {isTyping && (
                   <div className="flex items-start space-x-2">
-                    <div className="w-6 h-6 bg-drivi-blue rounded-full flex items-center justify-center flex-shrink-0">
+                    <div className="w-6 h-6 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center flex-shrink-0">
                       <Bot className="h-3 w-3 text-white" />
                     </div>
-                    <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-2 rounded-lg text-sm">
+                    <div className="bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 border border-purple-200 dark:border-gray-600 p-2 rounded-lg text-sm">
                       <div className="flex space-x-1">
-                        <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"></div>
-                        <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style={{ animationDelay: '0.1s' }}></div>
-                        <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
+                        <div className="w-2 h-2 bg-purple-400 rounded-full animate-bounce"></div>
+                        <div className="w-2 h-2 bg-pink-400 rounded-full animate-bounce" style={{ animationDelay: '0.1s' }}></div>
+                        <div className="w-2 h-2 bg-red-400 rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
                       </div>
                     </div>
                   </div>
@@ -222,7 +233,7 @@ export default function Chatbot() {
                   <Button
                     onClick={handleSendMessage}
                     size="sm"
-                    className="drivi-gradient-button-orange px-3"
+                    className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-3"
                     disabled={isTyping || !inputValue.trim()}
                   >
                     <Send className="h-4 w-4" />
