@@ -59,39 +59,13 @@ export default function Home() {
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
-                  <div className="absolute top-0 left-0 right-0 p-6">
-                    <div className="w-12 h-12 bg-gradient-to-r from-yellow-400 to-yellow-300 rounded-lg shadow-lg flex items-center justify-center animate-pulse">
-                      <svg className="w-6 h-6 text-yellow-800" fill="currentColor" viewBox="0 0 20 20">
-                        <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z" />
-                      </svg>
-                    </div>
-                  </div>
+
                   <div className="absolute bottom-0 left-0 right-0 p-6 text-white">
                     <h3 className="text-2xl font-bold mb-2">AI Processor Technology</h3>
                     <p className="text-yellow-200 font-semibold">Advanced Computing Power</p>
                   </div>
                 </div>
-                
-                {/* Floating AI chip elements */}
-                <div className="absolute -top-6 -right-6">
-                  <AnimatedChip variant="accent" animation="float" icon="chip" size="lg" />
-                </div>
-                <div className="absolute -bottom-6 -left-6">
-                  <AnimatedChip variant="secondary" animation="bounce" icon="bot" size="lg" />
-                </div>
-                <div className="absolute top-1/4 -right-8">
-                  <AnimatedChip variant="primary" animation="pulse" icon="brain" size="md" />
-                </div>
-                <div className="absolute bottom-1/4 -left-8">
-                  <div className="w-16 h-16 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full animate-float chip-glow flex items-center justify-center">
-                    <Microchip className="h-8 w-8 text-white" />
-                  </div>
-                </div>
-                <div className="absolute top-1/2 right-0 transform translate-x-1/2">
-                  <div className="w-20 h-20 bg-gradient-to-r from-orange-500 to-red-500 rounded-full animate-pulse chip-glow flex items-center justify-center">
-                    <Brain className="h-10 w-10 text-white" />
-                  </div>
-                </div>
+
               </div>
             </div>
           </div>
