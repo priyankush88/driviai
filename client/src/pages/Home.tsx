@@ -20,15 +20,15 @@ export default function Home() {
               <p className="text-xl text-gray-900 dark:text-gray-100 leading-relaxed font-semibold">
                 Transform your business with smart IT solutions and AI automation. We help small and medium businesses grow through innovative web design, billing software, inventory management, and 24/7 AI-powered support.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
-                <Link href="/contact">
-                  <Button className="drivi-gradient-button text-lg px-8 py-4">
+              <div className="flex flex-col gap-4 w-full max-w-md">
+                <Link href="/contact" className="w-full">
+                  <Button className="drivi-gradient-button text-lg px-6 py-4 w-full">
                     <Rocket className="mr-2 h-5 w-5" />
                     Get a Prototype in 48 Hours
                   </Button>
                 </Link>
-                <Link href="/contact">
-                  <Button variant="outline" className="border-2 border-drivi-orange text-drivi-orange hover:bg-drivi-orange hover:text-white text-lg px-8 py-4 transition-all duration-300">
+                <Link href="/contact" className="w-full">
+                  <Button variant="outline" className="border-2 border-drivi-orange text-drivi-orange hover:bg-drivi-orange hover:text-white text-lg px-6 py-4 transition-all duration-300 w-full">
                     <Calendar className="mr-2 h-5 w-5" />
                     Book Free Consultation
                   </Button>
