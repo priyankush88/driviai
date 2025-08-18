@@ -1,0 +1,238 @@
+import { useState, useRef, useEffect } from "react";
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader } from "@/components/ui/card";
+import { Input } from "@/components/ui/input";
+import { MessageCircle, X, Send, Bot, User } from "lucide-react";
+
+interface Message {
+  id: number;
+  text: string;
+  isBot: boolean;
+  timestamp: Date;
+}
+
+export default function Chatbot() {
+  const [isOpen, setIsOpen] = useState(false);
+  const [messages, setMessages] = useState<Message[]>([
+    {
+      id: 1,
+      text: "Hello! I'm Drivi.AI Assistant. How can I help you with our AI-powered IT solutions today?",
+      isBot: true,
+      timestamp: new Date()
+    }
+  ]);
+  const [inputValue, setInputValue] = useState("");
+  const [isTyping, setIsTyping] = useState(false);
+  const messagesEndRef = useRef<HTMLDivElement>(null);
+
+  const scrollToBottom = () => {
+    messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
+  };
+
+  useEffect(() => {
+    scrollToBottom();
+  }, [messages]);
+
+  const botResponses = {
+    greetings: [
+      "Hello! Welcome to Drivi.AI. How can I assist you today?",
+      "Hi there! I'm here to help you with our AI-powered solutions.",
+      "Welcome! What can I tell you about Drivi.AI's services?"
+    ],
+    services: [
+      "We offer web design, billing software, inventory management, and AI consulting services for small and medium businesses.",
+      "Our main services include custom web development, automated billing systems, smart inventory management, and AI integration consulting.",
+      "Drivi.AI specializes in AI-powered solutions: website development, billing automation, inventory systems, and business consulting."
+    ],
+    pricing: [
+      "Our pricing varies based on your specific needs. Would you like to schedule a consultation to discuss your requirements?",
+      "We offer competitive pricing tailored to small and medium businesses. Contact us at drivi.ai@outlook.com for a custom quote.",
+      "Pricing depends on the scope of your project. Call us at 8390388389 for a personalized quote."
+    ],
+    contact: [
+      "You can reach us at drivi.ai@outlook.com or call 8390388389. We're here to help!",
+      "Contact Ram Kamal Roy directly at drivi.ai@outlook.com or 8390388389 for immediate assistance.",
+      "Get in touch: Email us at drivi.ai@outlook.com or call 8390388389 for quick support."
+    ],
+    founder: [
+      "Ram Kamal Roy, our founder, has nearly 20 years of experience with leading organizations like ICICI, HSBC, Finastra, and Wipro Technologies.",
+      "Our founder Ram Kamal Roy is from Durgapur and specializes in AI-enabled IT solutions for business growth.",
+      "Ram Kamal Roy founded Drivi.AI to help small and medium businesses grow through intelligent technology solutions."
+    ],
+    default: [
+      "That's a great question! For detailed information, please contact us at drivi.ai@outlook.com or call 8390388389.",
+      "I'd be happy to connect you with our team for more specific details. Reach us at drivi.ai@outlook.com",
+      "For comprehensive answers, our experts are available at 8390388389 or drivi.ai@outlook.com"
+    ]
+  };
+
+  const getRandomResponse = (category: keyof typeof botResponses) => {
+    const responses = botResponses[category];
+    return responses[Math.floor(Math.random() * responses.length)];
+  };
+
+  const getBotResponse = (userMessage: string): string => {
+    const message = userMessage.toLowerCase();
+    
+    if (message.includes('hello') || message.includes('hi') || message.includes('hey')) {
+      return getRandomResponse('greetings');
+    } else if (message.includes('service') || message.includes('what do you do') || message.includes('help with')) {
+      return getRandomResponse('services');
+    } else if (message.includes('price') || message.includes('cost') || message.includes('quote')) {
+      return getRandomResponse('pricing');
+    } else if (message.includes('contact') || message.includes('phone') || message.includes('email')) {
+      return getRandomResponse('contact');
+    } else if (message.includes('founder') || message.includes('ram kamal') || message.includes('ceo')) {
+      return getRandomResponse('founder');
+    } else if (message.includes('web') || message.includes('website')) {
+      return "We create stunning, AI-powered websites that help businesses grow. Our web solutions are fast, intelligent, and user-friendly.";
+    } else if (message.includes('billing') || message.includes('invoice')) {
+      return "Our automated billing software streamlines your invoicing process with AI-powered features for faster, error-free billing.";
+    } else if (message.includes('inventory')) {
+      return "Our smart inventory management system uses AI to optimize stock levels, predict demand, and reduce operational costs.";
+    } else if (message.includes('ai') || message.includes('artificial intelligence')) {
+      return "We integrate AI into your business processes to automate tasks, improve efficiency, and drive growth. From chatbots to predictive analytics!";
+    } else {
+      return getRandomResponse('default');
+    }
+  };
+
+  const handleSendMessage = () => {
+    if (!inputValue.trim()) return;
+
+    const userMessage: Message = {
+      id: messages.length + 1,
+      text: inputValue,
+      isBot: false,
+      timestamp: new Date()
+    };
+
+    setMessages(prev => [...prev, userMessage]);
+    setInputValue("");
+    setIsTyping(true);
+
+    // Simulate bot thinking time
+    setTimeout(() => {
+      const botResponse: Message = {
+        id: messages.length + 2,
+        text: getBotResponse(inputValue),
+        isBot: true,
+        timestamp: new Date()
+      };
+      
+      setMessages(prev => [...prev, botResponse]);
+      setIsTyping(false);
+    }, 1000 + Math.random() * 1000); // Random delay between 1-2 seconds
+  };
+
+  const handleKeyPress = (e: React.KeyboardEvent) => {
+    if (e.key === 'Enter') {
+      handleSendMessage();
+    }
+  };
+
+  return (
+    <>
+      {/* Chatbot Toggle Button */}
+      <div className="fixed bottom-6 right-6 z-50">
+        <Button
+          onClick={() => setIsOpen(!isOpen)}
+          className="w-14 h-14 rounded-full drivi-gradient-button-orange shadow-2xl hover:shadow-3xl transition-all duration-300 animate-pulse"
+        >
+          {isOpen ? <X className="h-6 w-6" /> : <MessageCircle className="h-6 w-6" />}
+        </Button>
+      </div>
+
+      {/* Chatbot Window */}
+      {isOpen && (
+        <div className="fixed bottom-24 right-6 w-80 h-96 z-40 animate-in slide-in-from-bottom-5 duration-300">
+          <Card className="h-full flex flex-col shadow-2xl border-2 border-drivi-blue">
+            <CardHeader className="drivi-gradient-button text-white p-4 rounded-t-lg">
+              <div className="flex items-center space-x-2">
+                <div className="w-8 h-8 bg-white rounded-full flex items-center justify-center">
+                  <Bot className="h-5 w-5 text-drivi-blue" />
+                </div>
+                <div>
+                  <h3 className="font-bold text-sm">Drivi.AI Assistant</h3>
+                  <p className="text-xs opacity-90">Always here to help</p>
+                </div>
+              </div>
+            </CardHeader>
+            
+            <CardContent className="flex-1 flex flex-col p-0">
+              {/* Messages Area */}
+              <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-gray-50 dark:bg-gray-900">
+                {messages.map((message) => (
+                  <div
+                    key={message.id}
+                    className={`flex items-start space-x-2 ${
+                      message.isBot ? 'justify-start' : 'justify-end'
+                    }`}
+                  >
+                    {message.isBot && (
+                      <div className="w-6 h-6 bg-drivi-blue rounded-full flex items-center justify-center flex-shrink-0">
+                        <Bot className="h-3 w-3 text-white" />
+                      </div>
+                    )}
+                    <div
+                      className={`max-w-xs p-2 rounded-lg text-sm ${
+                        message.isBot
+                          ? 'bg-white dark:bg-gray-800 text-gray-900 dark:text-gray-100 border border-gray-200 dark:border-gray-700'
+                          : 'bg-drivi-orange text-white'
+                      }`}
+                    >
+                      {message.text}
+                    </div>
+                    {!message.isBot && (
+                      <div className="w-6 h-6 bg-drivi-orange rounded-full flex items-center justify-center flex-shrink-0">
+                        <User className="h-3 w-3 text-white" />
+                      </div>
+                    )}
+                  </div>
+                ))}
+                
+                {isTyping && (
+                  <div className="flex items-start space-x-2">
+                    <div className="w-6 h-6 bg-drivi-blue rounded-full flex items-center justify-center flex-shrink-0">
+                      <Bot className="h-3 w-3 text-white" />
+                    </div>
+                    <div className="bg-white dark:bg-gray-800 border border-gray-200 dark:border-gray-700 p-2 rounded-lg text-sm">
+                      <div className="flex space-x-1">
+                        <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce"></div>
+                        <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style={{ animationDelay: '0.1s' }}></div>
+                        <div className="w-2 h-2 bg-gray-400 rounded-full animate-bounce" style={{ animationDelay: '0.2s' }}></div>
+                      </div>
+                    </div>
+                  </div>
+                )}
+                <div ref={messagesEndRef} />
+              </div>
+
+              {/* Input Area */}
+              <div className="p-4 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">
+                <div className="flex space-x-2">
+                  <Input
+                    value={inputValue}
+                    onChange={(e) => setInputValue(e.target.value)}
+                    onKeyPress={handleKeyPress}
+                    placeholder="Type your message..."
+                    className="flex-1 text-sm"
+                    disabled={isTyping}
+                  />
+                  <Button
+                    onClick={handleSendMessage}
+                    size="sm"
+                    className="drivi-gradient-button-orange px-3"
+                    disabled={isTyping || !inputValue.trim()}
+                  >
+                    <Send className="h-4 w-4" />
+                  </Button>
+                </div>
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+      )}
+    </>
+  );
+}
