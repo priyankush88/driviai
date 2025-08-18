@@ -23,18 +23,18 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
               {/* Founder Ram Kamal Roy's professional photo */}
-              <div className="bg-gradient-to-br from-drivi-blue to-drivi-light-blue rounded-2xl p-8 text-center shadow-2xl">
-                <div className="w-72 h-96 mx-auto rounded-2xl mb-6 overflow-hidden border-4 border-white shadow-xl">
+              <div className="bg-gradient-to-br from-drivi-blue to-drivi-light-blue rounded-2xl p-4 text-center shadow-2xl">
+                <div className="w-64 h-72 mx-auto rounded-xl mb-4 overflow-hidden border-3 border-white shadow-xl">
                   <img 
                     src={founderPhoto} 
                     alt="Ram Kamal Roy - Founder & CEO of Drivi.AI" 
-                    className="w-full h-full object-cover object-top"
+                    className="w-full h-full object-cover object-center"
                   />
                 </div>
-                <div className="text-white text-lg font-semibold mb-2">
+                <div className="text-white text-lg font-semibold mb-1">
                   Ram Kamal Roy
                 </div>
-                <div className="text-blue-200">
+                <div className="text-blue-200 text-sm">
                   Founder & CEO
                 </div>
               </div>
