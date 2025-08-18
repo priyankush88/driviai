@@ -2,6 +2,7 @@ import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
 import { Rocket, Calendar, Phone, Target, Users, Clock, Microchip, Brain } from "lucide-react";
 import AnimatedChip from "@/components/ui/animated-chip";
+import { AIBrainAnimation, FloatingAINodes, AIParticleField } from "@/components/ui/AIAnimations";
 import goldenProcessor from "@/assets/golden-processor.png";
 
 export default function Home() {
@@ -70,7 +71,21 @@ export default function Home() {
                     <p className="text-yellow-200 font-semibold">Advanced Computing Power</p>
                   </div>
                 </div>
+              </div>
 
+              {/* AI Animation Layer */}
+              <div className="absolute -top-8 -right-8 w-80 h-80 pointer-events-none">
+                <FloatingAINodes />
+              </div>
+
+              {/* AI Brain Animation */}
+              <div className="absolute -bottom-16 -left-16 opacity-60">
+                <AIBrainAnimation />
+              </div>
+
+              {/* Particle Field Background */}
+              <div className="absolute inset-0 opacity-20 pointer-events-none">
+                <AIParticleField />
               </div>
             </div>
           </div>
