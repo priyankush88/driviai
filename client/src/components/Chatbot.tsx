@@ -3,6 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
 import { MessageCircle, X, Send, Bot, User } from "lucide-react";
+import driviLogo from "@/assets/drivi-logo.jpg";
 
 interface Message {
   id: number;
@@ -144,9 +145,17 @@ export default function Chatbot() {
           )}
           <Button
             onClick={() => setIsOpen(!isOpen)}
-            className="w-16 h-16 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 hover:from-purple-600 hover:via-pink-600 hover:to-red-600 shadow-2xl hover:shadow-3xl transition-all duration-300 text-white border-2 border-white"
+            className="w-16 h-16 rounded-full bg-gradient-to-r from-purple-500 via-pink-500 to-red-500 hover:from-purple-600 hover:via-pink-600 hover:to-red-600 shadow-2xl hover:shadow-3xl transition-all duration-300 text-white border-2 border-white p-2"
           >
-            {isOpen ? <X className="h-7 w-7" /> : <MessageCircle className="h-7 w-7" />}
+            {isOpen ? (
+              <X className="h-7 w-7" />
+            ) : (
+              <img 
+                src={driviLogo} 
+                alt="Drivi.AI" 
+                className="w-full h-full object-contain rounded-full"
+              />
+            )}
           </Button>
         </div>
       </div>
@@ -157,8 +166,12 @@ export default function Chatbot() {
           <Card className="h-full flex flex-col shadow-2xl border-2 border-purple-500">
             <CardHeader className="bg-gradient-to-r from-purple-600 via-pink-600 to-red-600 text-white p-4 rounded-t-lg">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg">
-                  <Bot className="h-6 w-6 text-purple-600" />
+                <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg p-1">
+                  <img 
+                    src={driviLogo} 
+                    alt="Drivi.AI" 
+                    className="w-full h-full object-contain rounded-full"
+                  />
                 </div>
                 <div>
                   <h3 className="font-bold text-sm">Ask Drivi.AI</h3>
@@ -181,8 +194,12 @@ export default function Chatbot() {
                     }`}
                   >
                     {message.isBot && (
-                      <div className="w-6 h-6 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center flex-shrink-0">
-                        <Bot className="h-3 w-3 text-white" />
+                      <div className="w-6 h-6 bg-white rounded-full flex items-center justify-center flex-shrink-0 border border-purple-300">
+                        <img 
+                          src={driviLogo} 
+                          alt="Drivi.AI" 
+                          className="w-4 h-4 object-contain rounded-full"
+                        />
                       </div>
                     )}
                     <div
@@ -204,8 +221,12 @@ export default function Chatbot() {
                 
                 {isTyping && (
                   <div className="flex items-start space-x-2">
-                    <div className="w-6 h-6 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center flex-shrink-0">
-                      <Bot className="h-3 w-3 text-white" />
+                    <div className="w-6 h-6 bg-white rounded-full flex items-center justify-center flex-shrink-0 border border-purple-300">
+                      <img 
+                        src={driviLogo} 
+                        alt="Drivi.AI" 
+                        className="w-4 h-4 object-contain rounded-full"
+                      />
                     </div>
                     <div className="bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 border border-purple-200 dark:border-gray-600 p-2 rounded-lg text-sm">
                       <div className="flex space-x-1">
