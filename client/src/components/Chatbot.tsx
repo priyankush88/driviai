@@ -16,7 +16,7 @@ export default function Chatbot() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: 1,
-      text: "Welcome to 24x7 Drivi Help! I'm your AI assistant ready to help with web design, billing software, inventory management, and AI consulting. How can I assist you today?",
+      text: "Welcome to Ask Drivi.AI! I'm your AI assistant ready to help with web design, billing software, inventory management, and AI consulting. How can I assist you today?",
       isBot: true,
       timestamp: new Date()
     }
@@ -139,7 +139,7 @@ export default function Chatbot() {
           {/* 24x7 Label */}
           {!isOpen && (
             <div className="absolute -top-12 -left-8 bg-gradient-to-r from-purple-600 to-pink-600 text-white px-3 py-1 rounded-full text-xs font-bold shadow-lg animate-bounce">
-              24x7 Drivi Help
+              Ask Drivi.AI
             </div>
           )}
           <Button
@@ -161,7 +161,7 @@ export default function Chatbot() {
                   <Bot className="h-6 w-6 text-purple-600" />
                 </div>
                 <div>
-                  <h3 className="font-bold text-sm">24x7 Drivi Help</h3>
+                  <h3 className="font-bold text-sm">Ask Drivi.AI</h3>
                   <p className="text-xs opacity-90">AI-Powered Assistant</p>
                 </div>
                 <div className="ml-auto">
