@@ -207,7 +207,7 @@ export default function Home() {
       <section className="drivi-section-light py-20">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
           <h2 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
-            Ready to Work with <span className="text-drivi-orange font-black">Ram & Team?</span>
+            Ready to Work with <span className="text-drivi-orange font-black">Drivi.AI Team?</span>
           </h2>
           <p className="text-xl text-gray-900 dark:text-gray-100 mb-8 max-w-2xl mx-auto font-semibold">
             Get a personal consultation with our founder and see how we can transform your business.
@@ -216,7 +216,7 @@ export default function Home() {
             <Link href="/contact">
               <Button className="drivi-gradient-button text-lg px-10 py-4">
                 <Phone className="mr-2 h-5 w-5" />
-                Schedule Call with Ram
+                Schedule Call with Drivi.AI Team
               </Button>
             </Link>
             <Link href="/testimonials">
