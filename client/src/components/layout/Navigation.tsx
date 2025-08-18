@@ -1,0 +1,94 @@
+import { useState } from "react";
+import { Link, useLocation } from "wouter";
+import { Menu, X, Microchip } from "lucide-react";
+import { Button } from "@/components/ui/button";
+
+export default function Navigation() {
+  const [isOpen, setIsOpen] = useState(false);
+  const [location] = useLocation();
+
+  const toggleMenu = () => setIsOpen(!isOpen);
+
+  const navLinks = [
+    { href: "/", label: "Home" },
+    { href: "/services", label: "Services" },
+    { href: "/why-choose-us", label: "Why Choose Us" },
+    { href: "/about", label: "About" },
+    { href: "/testimonials", label: "Testimonials" },
+    { href: "/faq", label: "FAQ" },
+  ];
+
+  return (
+    <nav className="bg-white shadow-lg sticky top-0 z-50 border-b-4 border-drivi-orange">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex justify-between h-20">
+          <div className="flex items-center">
+            <Link href="/" className="flex items-center">
+              <div className="w-12 h-12 bg-gradient-to-r from-drivi-blue to-drivi-light-blue rounded-full flex items-center justify-center">
+                <Microchip className="h-6 w-6 text-white" />
+              </div>
+              <span className="ml-3 text-2xl font-bold drivi-gradient-text">Drivi.AI</span>
+            </Link>
+          </div>
+          
+          {/* Desktop Navigation */}
+          <div className="hidden md:flex items-center space-x-8">
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className={`font-medium transition-colors duration-300 ${
+                  location === link.href
+                    ? "text-drivi-orange"
+                    : "text-drivi-blue hover:text-drivi-orange"
+                }`}
+              >
+                {link.label}
+              </Link>
+            ))}
+            <Link href="/contact">
+              <Button className="drivi-gradient-button">
+                Contact Us
+              </Button>
+            </Link>
+          </div>
+
+          {/* Mobile menu button */}
+          <div className="md:hidden flex items-center">
+            <Button
+              variant="ghost"
+              size="sm"
+              onClick={toggleMenu}
+              className="text-drivi-blue"
+            >
+              {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
+            </Button>
+          </div>
+        </div>
+      </div>
+
+      {/* Mobile Navigation */}
+      {isOpen && (
+        <div className="md:hidden bg-drivi-dark">
+          <div className="px-4 pt-4 pb-4 space-y-2">
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={link.href}
+                className="block text-white hover:text-drivi-orange py-2 font-medium transition-colors duration-300"
+                onClick={() => setIsOpen(false)}
+              >
+                {link.label}
+              </Link>
+            ))}
+            <Link href="/contact" className="block pt-4" onClick={() => setIsOpen(false)}>
+              <Button className="drivi-gradient-button-orange w-full">
+                Contact Us
+              </Button>
+            </Link>
+          </div>
+        </div>
+      )}
+    </nav>
+  );
+}

@@ -1,0 +1,142 @@
+import { Button } from "@/components/ui/button";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Palette, Receipt, Package, Brain, Check, Phone } from "lucide-react";
+import { Link } from "wouter";
+
+export default function Services() {
+  const services = [
+    {
+      icon: <Palette className="h-8 w-8" />,
+      title: "Web Design",
+      description: "Modern, responsive websites that convert visitors into customers. Static and dynamic solutions tailored to your business needs.",
+      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+      features: ["Responsive Design", "SEO Optimized", "E-commerce Ready"],
+      borderColor: "border-drivi-blue",
+      iconBg: "bg-drivi-blue"
+    },
+    {
+      icon: <Receipt className="h-8 w-8" />,
+      title: "Billing Software",
+      description: "Automated billing solutions with payment gateway integration, GST compliance, and smart invoice management.",
+      image: "https://images.unsplash.com/photo-1563206767-5b18f218e8de?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+      features: ["GST Compliant", "Auto Reminders", "Multi-Payment Gateway"],
+      borderColor: "border-drivi-orange",
+      iconBg: "bg-drivi-orange"
+    },
+    {
+      icon: <Package className="h-8 w-8" />,
+      title: "Inventory Management",
+      description: "Smart inventory tracking with real-time analytics, automated stock alerts, and demand forecasting.",
+      image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+      features: ["Real-time Tracking", "Smart Alerts", "Analytics Dashboard"],
+      borderColor: "border-drivi-light-blue",
+      iconBg: "bg-drivi-light-blue"
+    },
+    {
+      icon: <Brain className="h-8 w-8" />,
+      title: "AI Consulting",
+      description: "Transform your business with AI automation, chatbots, and intelligent workflows tailored to your industry.",
+      image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+      features: ["AI Chatbots", "Process Automation", "Predictive Analytics"],
+      borderColor: "border-purple-600",
+      iconBg: "bg-purple-600"
+    }
+  ];
+
+  return (
+    <div>
+      {/* Header Section */}
+      <section className="drivi-section-dark py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-6">
+              Our <span className="text-drivi-orange">Services</span>
+            </h1>
+            <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+              Comprehensive AI-powered IT solutions designed to accelerate your business growth
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {services.map((service, index) => (
+              <Card key={index} className={`drivi-card ${service.borderColor} hover:shadow-2xl transform hover:scale-105 transition-all duration-300`}>
+                <CardHeader>
+                  <img 
+                    src={service.image} 
+                    alt={`${service.title} AI technology`} 
+                    className="rounded-lg mb-6 w-full h-48 object-cover"
+                  />
+                  <div className={`${service.iconBg} rounded-full w-16 h-16 flex items-center justify-center mb-6 text-white`}>
+                    {service.icon}
+                  </div>
+                  <CardTitle className="text-2xl font-bold text-drivi-blue">{service.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                  <p className="text-gray-600 mb-6">{service.description}</p>
+                  <ul className="text-sm text-gray-600 space-y-2">
+                    {service.features.map((feature, featureIndex) => (
+                      <li key={featureIndex} className="flex items-center">
+                        <Check className="h-4 w-4 text-drivi-orange mr-2" />
+                        {feature}
+                      </li>
+                    ))}
+                  </ul>
+                </CardContent>
+              </Card>
+            ))}
+          </div>
+
+          <div className="text-center mt-16">
+            <Link href="/contact">
+              <Button className="drivi-gradient-button-orange text-lg px-10 py-4">
+                <Phone className="mr-2 h-5 w-5" />
+                Call Now: 8390388389
+              </Button>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* Additional Services Section */}
+      <section className="drivi-section-light py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <h2 className="text-4xl font-bold text-center text-drivi-blue mb-12">
+            What Makes Our Services <span className="text-drivi-orange">Special?</span>
+          </h2>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            <div className="text-center">
+              <div className="bg-drivi-blue rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                <Brain className="h-10 w-10 text-white" />
+              </div>
+              <h3 className="text-2xl font-bold text-drivi-blue mb-4">AI-Powered</h3>
+              <p className="text-gray-600">
+                Every solution is enhanced with artificial intelligence to automate processes and provide intelligent insights.
+              </p>
+            </div>
+            
+            <div className="text-center">
+              <div className="bg-drivi-orange rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                <Receipt className="h-10 w-10 text-white" />
+              </div>
+              <h3 className="text-2xl font-bold text-drivi-blue mb-4">Integrated Solutions</h3>
+              <p className="text-gray-600">
+                All our services work together seamlessly, providing a unified ecosystem for your business operations.
+              </p>
+            </div>
+            
+            <div className="text-center">
+              <div className="bg-drivi-light-blue rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-6">
+                <Phone className="h-10 w-10 text-white" />
+              </div>
+              <h3 className="text-2xl font-bold text-drivi-blue mb-4">24/7 Support</h3>
+              <p className="text-gray-600">
+                Round-the-clock support through AI chatbots and human experts to ensure your business never stops.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+  );
+}
