@@ -20,10 +20,10 @@ export default function About() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12 items-center">
+          <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="relative">
               {/* Founder Ram Kamal Roy's professional photo */}
-              <div className="bg-gradient-to-br from-drivi-blue to-drivi-light-blue rounded-2xl p-4 text-center shadow-2xl">
+              <div className="bg-gradient-to-br from-drivi-blue to-drivi-light-blue rounded-2xl p-4 text-center shadow-2xl mt-0">
                 <div className="w-64 h-72 mx-auto rounded-xl mb-4 overflow-hidden border-4 border-white shadow-xl">
                   <img 
                     src={founderPhoto} 
