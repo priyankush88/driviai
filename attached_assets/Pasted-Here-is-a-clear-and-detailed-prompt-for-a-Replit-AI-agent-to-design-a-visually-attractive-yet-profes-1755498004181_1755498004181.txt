@@ -1,0 +1,76 @@
+Here is a clear and detailed prompt for a Replit AI agent to design a visually attractive yet professional website for Drivi.AI, incorporating the requirements and insights from your attached documents:
+
+***
+
+## Prompt for Replit AI Agent: Drivi.AI Website
+
+**Company Name:** Drivi.AI  
+**Founder:** Ram Kamal Roy  
+**Contact Info:**  
+- Phone: 8390388389  
+- Email: drivi.ai@outlook.com  
+
+### 1. Visual Style & Professionalism
+
+- Create a modern, visually appealing website that exudes professionalism and trustworthiness, appealing to small and medium business owners.
+- Use bold headers, clean layouts, and a color scheme suggesting innovation (suggested: blue, white, and accent colors).
+- Integrate branded elements: Drivi.AI logo (placeholder if unavailable), modern icons, and smooth transitions for a premium feel.
+
+### 2. Core Elements & Pages
+
+- **Home Page:** 
+  - Warm introduction to Drivi.AI and founder Ram Kamal Roy, reflecting the mission to help businesses grow via smart IT & AI solutions.
+  - Brief summary of Drivi.AI’s vision and value proposition.
+  - Prominent display of contact information.
+- **Services Page:**  
+  - Modular sections for each offering:
+    - Attractive web design (static and dynamic)
+    - Billing software
+    - Inventory management
+    - AI-powered IT consulting and automation solutions
+  - Emphasize that the company provides both development and ongoing 24/7 support.
+- **Why Choose Us / Differentiators:**
+  - Fastest turnaround time
+  - Customized solutions, not just websites
+  - AI chatbot for customer support
+  - Smart analytics dashboards
+  - Seamless integrations (payment gateways, CRM, booking, etc.)
+  - Scalable and future-ready technology
+- **Contact Page:**
+  - Easy-to-use contact form
+  - Display phone number and email
+  - Option for live chat via embedded AI chatbot
+- **Case Studies / Testimonials Page:**
+  - Add placeholder for success stories and client testimonials, showing proven results and pilot programs.
+- **FAQ / Objection Handling Page:**
+  - Address common objections of small business owners (cost, tech-savviness, time, digital adoption, security, logistics, results).  
+  - Offer strategic, reassuring responses as listed in the attached tables.
+
+### 3. Features
+
+- Integration of AI chatbot for handling 24/7 queries.
+- Smart booking and payment integration.
+- Mobile responsiveness across all devices.
+- Secure payment gateway options (Razorpay, Stripe, Paytm).
+- Support for social selling (Instagram, Facebook, WhatsApp).
+- User-friendly dashboard for analytics and inventory management.
+
+### 4. Additional Details
+
+- Clear call-to-action buttons (e.g., “Book a Free Consultation”, “Get a Prototype in 48 Hours”).
+- Highlight ongoing support and commitment as a digital growth partner, not just a vendor.
+- Ensure SSL certificate (mention in footer).
+- Navigation should be intuitive and fast-loading.
+
+***
+
+**Reference Materials:**  
+The design and copy should draw from the attached “Drivi.AI.pptx” and “Drivi.AI_Pointers.docx” to ensure alignment with company vision, client-centric approach, and common objections facing business owners transitioning online.
+
+***
+
+**End Goal:**  
+Build a website that clearly communicates Drivi.AI’s AI-enabled, solutions-focused IT services for small and medium businesses—combining professional aesthetics with actionable, easy-to-navigate information, and driving engagement through modern digital features.
+
+[1] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/88084571/92813ebb-01fe-4b4a-a1ec-f40b5941c626/Drivi.AI.pptx
+[2] https://ppl-ai-file-upload.s3.amazonaws.com/web/direct-files/attachments/88084571/71bdd2aa-fd7b-41f8-a92a-aa9d47de8814/Drivi.AI_Pointers.docx
