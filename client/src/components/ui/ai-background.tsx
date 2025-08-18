@@ -1,4 +1,4 @@
-import AnimatedChip from "./animated-chip";
+import { Zap, Target, Rocket } from "lucide-react";
 
 interface AIBackgroundProps {
   className?: string;
@@ -7,15 +7,21 @@ interface AIBackgroundProps {
 export default function AIBackground({ className = "" }: AIBackgroundProps) {
   return (
     <div className={`absolute inset-0 overflow-hidden pointer-events-none ${className}`}>
-      {/* Floating AI elements */}
+      {/* Professional floating elements */}
       <div className="absolute top-10 left-10">
-        <AnimatedChip variant="primary" animation="float" icon="chip" size="sm" />
+        <div className="w-8 h-8 bg-gradient-to-r from-blue-500 to-blue-600 rounded-lg shadow-lg flex items-center justify-center animate-float opacity-30">
+          <Zap className="h-4 w-4 text-white" />
+        </div>
       </div>
       <div className="absolute top-20 right-20">
-        <AnimatedChip variant="secondary" animation="bounce" icon="brain" size="sm" />
+        <div className="w-8 h-8 bg-gradient-to-r from-orange-500 to-orange-600 rounded-lg shadow-lg flex items-center justify-center animate-bounce opacity-30">
+          <Target className="h-4 w-4 text-white" />
+        </div>
       </div>
       <div className="absolute bottom-20 left-20">
-        <AnimatedChip variant="accent" animation="pulse" icon="bot" size="sm" />
+        <div className="w-8 h-8 bg-gradient-to-r from-purple-500 to-purple-600 rounded-lg shadow-lg flex items-center justify-center animate-pulse opacity-30">
+          <Rocket className="h-4 w-4 text-white" />
+        </div>
       </div>
       <div className="absolute bottom-10 right-10">
         <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full animate-float chip-glow opacity-50 flex items-center justify-center">
@@ -32,7 +38,9 @@ export default function AIBackground({ className = "" }: AIBackgroundProps) {
         </div>
       </div>
       <div className="absolute top-1/3 right-5">
-        <AnimatedChip variant="primary" animation="float" icon="chip" size="sm" />
+        <div className="w-6 h-6 bg-gradient-to-r from-green-500 to-green-600 rounded-lg shadow-lg flex items-center justify-center animate-float opacity-30">
+          <div className="w-2 h-2 bg-white rounded-full" />
+        </div>
       </div>
       
       {/* Gradient overlays for depth */}

@@ -2,8 +2,8 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import { Mail, Phone, Award, Users, Lightbulb, GraduationCap } from "lucide-react";
 import { Link } from "wouter";
-import AnimatedChip from "@/components/ui/animated-chip";
 import AIBackground from "@/components/ui/ai-background";
+import founderPhoto from "@/assets/founder-photo.png";
 
 export default function About() {
   return (
@@ -23,18 +23,37 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
               {/* Founder Ram Kamal Roy's professional photo */}
-              <img 
-                src="@assets/image_1755498661969.png" 
-                alt="Ram Kamal Roy - Founder of Drivi.AI" 
-                className="rounded-2xl shadow-2xl w-full max-w-md mx-auto"
-              />
+              <div className="bg-gradient-to-br from-drivi-blue to-drivi-light-blue rounded-2xl p-8 text-center shadow-2xl">
+                <div className="w-64 h-64 mx-auto rounded-full mb-6 overflow-hidden border-4 border-white shadow-xl">
+                  <img 
+                    src={founderPhoto} 
+                    alt="Ram Kamal Roy - Founder & CEO of Drivi.AI" 
+                    className="w-full h-full object-cover object-center"
+                  />
+                </div>
+                <div className="text-white text-lg font-semibold mb-2">
+                  Ram Kamal Roy
+                </div>
+                <div className="text-blue-200">
+                  Founder & CEO
+                </div>
+              </div>
               
-              {/* Floating elements around founder photo */}
+              {/* Professional decorative elements */}
               <div className="absolute -top-4 -right-4">
-                <AnimatedChip variant="secondary" animation="float" icon="brain" />
+                <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-blue-600 rounded-xl shadow-lg flex items-center justify-center animate-float">
+                  <Award className="h-6 w-6 text-white" />
+                </div>
               </div>
               <div className="absolute -bottom-4 -left-4">
-                <AnimatedChip variant="primary" animation="bounce" icon="chip" />
+                <div className="w-12 h-12 bg-gradient-to-r from-orange-500 to-orange-600 rounded-xl shadow-lg flex items-center justify-center animate-bounce">
+                  <Lightbulb className="h-6 w-6 text-white" />
+                </div>
+              </div>
+              <div className="absolute top-1/2 -right-8">
+                <div className="w-10 h-10 bg-gradient-to-r from-purple-500 to-purple-600 rounded-lg shadow-lg flex items-center justify-center animate-pulse">
+                  <GraduationCap className="h-5 w-5 text-white" />
+                </div>
               </div>
             </div>
 
