@@ -118,29 +118,39 @@ export default function Chatbot() {
   };
 
   const handleSendMessage = () => {
-    if (!inputValue.trim()) return;
+    if (!inputValue.trim() || isTyping) return;
 
+    const currentInput = inputValue;
     const userMessage: Message = {
-      id: messages.length + 1,
-      text: inputValue,
+      id: Date.now(),
+      text: currentInput,
       isBot: false,
       timestamp: new Date()
     };
 
-    setMessages(prev => [...prev, userMessage]);
+    setMessages(prev => {
+      const newMessages = [...prev, userMessage];
+      // Keep only last 6 messages to prevent UI overflow
+      return newMessages.length > 6 ? newMessages.slice(-6) : newMessages;
+    });
+    
     setInputValue("");
     setIsTyping(true);
 
     // Simulate bot thinking time
     setTimeout(() => {
       const botResponse: Message = {
-        id: messages.length + 2,
-        text: getBotResponse(inputValue),
+        id: Date.now() + 1,
+        text: getBotResponse(currentInput),
         isBot: true,
         timestamp: new Date()
       };
       
-      setMessages(prev => [...prev, botResponse]);
+      setMessages(prev => {
+        const newMessages = [...prev, botResponse];
+        // Keep only last 6 messages to prevent UI overflow
+        return newMessages.length > 6 ? newMessages.slice(-6) : newMessages;
+      });
       setIsTyping(false);
     }, 1000 + Math.random() * 1000); // Random delay between 1-2 seconds
   };
@@ -181,8 +191,8 @@ export default function Chatbot() {
 
       {/* Chatbot Window */}
       {isOpen && (
-        <div className="fixed bottom-24 right-2 sm:right-6 w-[90vw] sm:w-80 max-w-sm h-96 z-40 animate-in slide-in-from-bottom-5 duration-300">
-          <Card className="h-full flex flex-col shadow-2xl border-2 border-purple-500">
+        <div className="fixed bottom-24 right-2 sm:right-6 w-[90vw] sm:w-80 max-w-sm h-[450px] z-40 animate-in slide-in-from-bottom-5 duration-300">
+          <Card className="h-full flex flex-col shadow-2xl border-2 border-purple-500 overflow-hidden">
             <CardHeader className="bg-gradient-to-r from-purple-600 via-pink-600 to-red-600 text-white p-4 rounded-t-lg relative">
               <div className="flex items-center space-x-3 pr-8">
                 <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg p-1">
@@ -233,7 +243,7 @@ export default function Chatbot() {
                       </div>
                     )}
                     <div
-                      className={`max-w-xs p-2 rounded-lg text-sm break-words ${
+                      className={`max-w-[200px] p-2 rounded-lg text-sm break-words whitespace-pre-wrap ${
                         message.isBot
                           ? `bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 text-gray-900 dark:text-gray-100 border border-purple-200 dark:border-gray-600 ${messages.length > 2 ? 'ml-8' : ''}`
                           : 'bg-gradient-to-r from-blue-500 to-cyan-500 text-white'
@@ -272,39 +282,39 @@ export default function Chatbot() {
                 <div ref={messagesEndRef} />
               </div>
               
-              {/* Scroll to Bottom Button */}
-              {showScrollButton && (
-                <Button
-                  onClick={scrollToBottom}
-                  className="absolute bottom-20 right-4 w-10 h-10 rounded-full bg-purple-500 hover:bg-purple-600 text-white shadow-lg z-10"
-                  size="sm"
-                >
-                  <ChevronDown className="h-4 w-4" />
-                </Button>
-              )}
-
-              {/* Input Area */}
-              <div className="p-4 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">
-                <div className="flex space-x-2">
+              {/* Input Area - Fixed Position */}
+              <div className="p-3 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 flex-shrink-0">
+                <div className="flex space-x-2 items-center">
                   <Input
                     value={inputValue}
                     onChange={(e) => setInputValue(e.target.value)}
                     onKeyPress={handleKeyPress}
                     placeholder="Type your message..."
-                    className="flex-1 text-sm touch-manipulation"
+                    className="flex-1 text-sm touch-manipulation h-10"
                     style={{ fontSize: '16px' }}
                     disabled={isTyping}
                   />
                   <Button
                     onClick={handleSendMessage}
                     size="sm"
-                    className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-3 touch-manipulation min-h-[44px]"
+                    className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-3 touch-manipulation h-10 w-10 flex-shrink-0"
                     disabled={isTyping || !inputValue.trim()}
                   >
                     <Send className="h-4 w-4" />
                   </Button>
                 </div>
               </div>
+
+              {/* Scroll to Bottom Button */}
+              {showScrollButton && (
+                <Button
+                  onClick={scrollToBottom}
+                  className="absolute bottom-16 right-4 w-8 h-8 rounded-full bg-purple-500 hover:bg-purple-600 text-white shadow-lg z-10"
+                  size="sm"
+                >
+                  <ChevronDown className="h-3 w-3" />
+                </Button>
+              )}
             </CardContent>
           </Card>
         </div>
