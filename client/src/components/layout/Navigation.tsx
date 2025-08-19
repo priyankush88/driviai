@@ -20,17 +20,20 @@ export default function Navigation() {
   ];
 
   return (
-    <nav className="bg-white dark:bg-gray-900 shadow-2xl sticky top-0 z-50 border-b-4 border-drivi-orange vibrant-border rounded-b-3xl nav-3d-effect">
+    <nav className="bg-white dark:bg-gray-900 shadow-2xl sticky top-0 z-50 border-b-4 border-drivi-orange vibrant-border rounded-3xl m-4 nav-3d-effect animate-pulse-glow">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between h-20">
           <div className="flex items-center">
             <Link href="/" className="flex items-center">
-              <img 
-                src={logoUrl} 
-                alt="Drivi.AI Logo" 
-                className="h-12 w-auto object-contain"
-              />
-              <span className="ml-3 text-2xl font-bold drivi-gradient-text">Drivi.AI</span>
+              <div className="relative">
+                <img 
+                  src={logoUrl} 
+                  alt="Drivi.AI Logo" 
+                  className="h-12 w-auto object-contain animate-rotate-slow"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-drivi-blue/20 to-drivi-orange/20 rounded-full animate-pulse"></div>
+              </div>
+              <span className="ml-3 text-2xl font-bold drivi-gradient-text animate-gradient">Drivi.AI</span>
             </Link>
           </div>
           
