@@ -164,8 +164,8 @@ export default function Chatbot() {
       {isOpen && (
         <div className="fixed bottom-24 right-2 sm:right-6 w-[90vw] sm:w-80 max-w-sm h-96 z-40 animate-in slide-in-from-bottom-5 duration-300">
           <Card className="h-full flex flex-col shadow-2xl border-2 border-purple-500">
-            <CardHeader className="bg-gradient-to-r from-purple-600 via-pink-600 to-red-600 text-white p-4 rounded-t-lg">
-              <div className="flex items-center space-x-3">
+            <CardHeader className="bg-gradient-to-r from-purple-600 via-pink-600 to-red-600 text-white p-4 rounded-t-lg relative">
+              <div className="flex items-center space-x-3 pr-8">
                 <div className="w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-lg p-1">
                   <img 
                     src={driviLogo} 
@@ -173,7 +173,7 @@ export default function Chatbot() {
                     className="w-full h-full object-contain rounded-full"
                   />
                 </div>
-                <div>
+                <div className="flex-1">
                   <h3 className="font-bold text-sm">Ask Drivi.AI</h3>
                   <p className="text-xs opacity-90">AI-Powered Assistant</p>
                 </div>
@@ -181,6 +181,14 @@ export default function Chatbot() {
                   <div className="w-3 h-3 bg-green-400 rounded-full animate-pulse"></div>
                 </div>
               </div>
+              <Button
+                variant="ghost"
+                size="sm"
+                onClick={() => setIsOpen(false)}
+                className="absolute top-2 right-2 text-white hover:bg-white hover:bg-opacity-20 h-8 w-8 p-0 z-10 rounded-full bg-black bg-opacity-30"
+              >
+                <X className="h-4 w-4" />
+              </Button>
             </CardHeader>
             
             <CardContent className="flex-1 flex flex-col p-0">
@@ -250,13 +258,14 @@ export default function Chatbot() {
                     onChange={(e) => setInputValue(e.target.value)}
                     onKeyPress={handleKeyPress}
                     placeholder="Type your message..."
-                    className="flex-1 text-sm"
+                    className="flex-1 text-sm touch-manipulation"
+                    style={{ fontSize: '16px' }}
                     disabled={isTyping}
                   />
                   <Button
                     onClick={handleSendMessage}
                     size="sm"
-                    className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-3"
+                    className="bg-gradient-to-r from-purple-500 to-pink-500 hover:from-purple-600 hover:to-pink-600 text-white px-3 touch-manipulation min-h-[44px]"
                     disabled={isTyping || !inputValue.trim()}
                   >
                     <Send className="h-4 w-4" />

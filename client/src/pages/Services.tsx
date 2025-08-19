@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Palette, Receipt, Package, Brain, Check, Phone } from "lucide-react";
 import aiConsultingImage from "@/assets/ai-consulting-image.jpg";
+import mobileAppImage from "@assets/generated_images/Mobile_app_development_workspace_ab41357e.png";
 import { Link } from "wouter";
 import AIBackground from "@/components/ui/ai-background";
 
@@ -38,7 +39,7 @@ export default function Services() {
       icon: <Package className="h-8 w-8" />,
       title: "Mobile App Development",
       description: "Cross-platform mobile applications for iOS and Android with modern UI/UX design and seamless performance.",
-      image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+      image: mobileAppImage,
       features: ["iOS & Android", "Cross-Platform", "Modern UI/UX", "Performance Optimized"],
       borderColor: "border-drivi-light-blue",
       iconBg: "bg-drivi-light-blue"
