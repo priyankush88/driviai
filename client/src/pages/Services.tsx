@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Palette, Receipt, Package, Brain, Check, Phone } from "lucide-react";
 import aiConsultingImage from "@assets/image_1755573326616.png";
+import billingImage from "@assets/generated_images/Bright_billing_software_interface_b79a3474.png";
 import mobileAppImage from "@assets/generated_images/Mobile_app_development_workspace_ab41357e.png";
 import { Link } from "wouter";
 import AIBackground from "@/components/ui/ai-background";
@@ -30,7 +31,7 @@ export default function Services() {
       icon: <Receipt className="h-8 w-8" />,
       title: "Billing Software & Inventory Management",
       description: "Integrated billing and inventory solutions with payment gateway integration, GST compliance, real-time tracking, and smart analytics.",
-      image: "https://images.unsplash.com/photo-1563206767-5b18f218e8de?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+      image: billingImage,
       features: ["GST Compliant", "Real-time Tracking", "Auto Reminders", "Smart Analytics"],
       borderColor: "border-drivi-orange",
       iconBg: "bg-drivi-orange"
