@@ -2,7 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
-import { MessageCircle, X, Send, Bot, User } from "lucide-react";
+import { MessageCircle, X, Send, Bot, User, ChevronDown } from "lucide-react";
 import driviLogo from "@/assets/drivi-logo.jpg";
 
 interface Message {
@@ -24,14 +24,33 @@ export default function Chatbot() {
   ]);
   const [inputValue, setInputValue] = useState("");
   const [isTyping, setIsTyping] = useState(false);
+  const [showScrollButton, setShowScrollButton] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
+  const messagesContainerRef = useRef<HTMLDivElement>(null);
 
   const scrollToBottom = () => {
     messagesEndRef.current?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const handleScroll = () => {
+    const container = messagesContainerRef.current;
+    if (container) {
+      const { scrollTop, scrollHeight, clientHeight } = container;
+      const isAtBottom = scrollTop + clientHeight >= scrollHeight - 50;
+      setShowScrollButton(!isAtBottom && messages.length > 3);
+    }
+  };
+
   useEffect(() => {
     scrollToBottom();
+  }, [messages]);
+
+  useEffect(() => {
+    const container = messagesContainerRef.current;
+    if (container) {
+      container.addEventListener('scroll', handleScroll);
+      return () => container.removeEventListener('scroll', handleScroll);
+    }
   }, [messages]);
 
   const botResponses = {
@@ -191,9 +210,12 @@ export default function Chatbot() {
               </Button>
             </CardHeader>
             
-            <CardContent className="flex-1 flex flex-col p-0">
+            <CardContent className="flex-1 flex flex-col p-0 relative">
               {/* Messages Area */}
-              <div className="flex-1 overflow-y-auto p-4 space-y-3 bg-gray-50 dark:bg-gray-900">
+              <div 
+                ref={messagesContainerRef}
+                className="flex-1 overflow-y-auto p-4 space-y-3 bg-gray-50 dark:bg-gray-900 scroll-smooth"
+              >
                 {messages.map((message) => (
                   <div
                     key={message.id}
@@ -211,7 +233,7 @@ export default function Chatbot() {
                       </div>
                     )}
                     <div
-                      className={`max-w-xs p-2 rounded-lg text-sm ${
+                      className={`max-w-xs p-2 rounded-lg text-sm break-words ${
                         message.isBot
                           ? `bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 text-gray-900 dark:text-gray-100 border border-purple-200 dark:border-gray-600 ${messages.length > 2 ? 'ml-8' : ''}`
                           : 'bg-gradient-to-r from-blue-500 to-cyan-500 text-white'
@@ -249,6 +271,17 @@ export default function Chatbot() {
                 )}
                 <div ref={messagesEndRef} />
               </div>
+              
+              {/* Scroll to Bottom Button */}
+              {showScrollButton && (
+                <Button
+                  onClick={scrollToBottom}
+                  className="absolute bottom-20 right-4 w-10 h-10 rounded-full bg-purple-500 hover:bg-purple-600 text-white shadow-lg z-10"
+                  size="sm"
+                >
+                  <ChevronDown className="h-4 w-4" />
+                </Button>
+              )}
 
               {/* Input Area */}
               <div className="p-4 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800">

@@ -1,6 +1,6 @@
 import { Link } from "wouter";
 import { Microchip, Phone, Mail } from "lucide-react";
-import { SiFacebook, SiLinkedin, SiX, SiInstagram } from "react-icons/si";
+import { SiFacebook, SiLinkedin, SiX, SiInstagram, SiWhatsapp } from "react-icons/si";
 import logoUrl from "@/assets/logo.jpg";
 
 export default function Footer() {
@@ -21,16 +21,19 @@ export default function Footer() {
               Empowering small and medium businesses with AI-powered IT solutions. We're not just a vendor - we're your digital growth partner.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="bg-[#1877F2] hover:bg-blue-700 p-3 rounded-full transition-colors duration-300">
+              <a href="#" className="bg-[#25D366] hover:bg-green-600 p-3 rounded-full transition-colors duration-300 touch-manipulation min-h-[44px] min-w-[44px] flex items-center justify-center">
+                <SiWhatsapp className="h-4 w-4 text-white" />
+              </a>
+              <a href="#" className="bg-[#1877F2] hover:bg-blue-700 p-3 rounded-full transition-colors duration-300 touch-manipulation min-h-[44px] min-w-[44px] flex items-center justify-center">
                 <SiFacebook className="h-4 w-4 text-white" />
               </a>
-              <a href="#" className="bg-[#0A66C2] hover:bg-blue-700 p-3 rounded-full transition-colors duration-300">
+              <a href="#" className="bg-[#0A66C2] hover:bg-blue-700 p-3 rounded-full transition-colors duration-300 touch-manipulation min-h-[44px] min-w-[44px] flex items-center justify-center">
                 <SiLinkedin className="h-4 w-4 text-white" />
               </a>
-              <a href="#" className="bg-black hover:bg-gray-800 p-3 rounded-full transition-colors duration-300">
+              <a href="#" className="bg-black hover:bg-gray-800 p-3 rounded-full transition-colors duration-300 touch-manipulation min-h-[44px] min-w-[44px] flex items-center justify-center">
                 <SiX className="h-4 w-4 text-white" />
               </a>
-              <a href="#" className="bg-gradient-to-br from-[#405DE6] via-[#5851DB] via-[#833AB4] via-[#C13584] via-[#E1306C] to-[#FD1D1D] hover:opacity-80 p-3 rounded-full transition-all duration-300">
+              <a href="#" className="bg-gradient-to-br from-[#405DE6] via-[#5851DB] via-[#833AB4] via-[#C13584] via-[#E1306C] to-[#FD1D1D] hover:opacity-80 p-3 rounded-full transition-all duration-300 touch-manipulation min-h-[44px] min-w-[44px] flex items-center justify-center">
                 <SiInstagram className="h-4 w-4 text-white" />
               </a>
             </div>
