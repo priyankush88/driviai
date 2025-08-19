@@ -4,7 +4,7 @@ import { Palette, Receipt, Package, Brain, Check, Phone } from "lucide-react";
 import aiConsultingImage from "@assets/image_1755573326616.png";
 import webDesignImage from "@assets/generated_images/Bright_web_design_workspace_c60a296e.png";
 import billingImage from "@assets/generated_images/Bright_billing_software_interface_b79a3474.png";
-import mobileAppImage from "@assets/generated_images/Mobile_app_development_workspace_ab41357e.png";
+import mobileAppImage from "@assets/generated_images/Bright_mobile_app_development_05a5f873.png";
 import { Link } from "wouter";
 import AIBackground from "@/components/ui/ai-background";
 
