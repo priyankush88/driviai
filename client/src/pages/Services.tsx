@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Palette, Receipt, Package, Brain, Check, Phone } from "lucide-react";
 import aiConsultingImage from "@assets/image_1755573326616.png";
+import webDesignImage from "@assets/generated_images/Bright_web_design_workspace_c60a296e.png";
 import billingImage from "@assets/generated_images/Bright_billing_software_interface_b79a3474.png";
 import mobileAppImage from "@assets/generated_images/Mobile_app_development_workspace_ab41357e.png";
 import { Link } from "wouter";
@@ -22,7 +23,7 @@ export default function Services() {
       icon: <Palette className="h-8 w-8" />,
       title: "Web Design & Digital Marketing",
       description: "Modern, responsive websites with integrated SEO and digital marketing strategies that convert visitors into customers.",
-      image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
+      image: webDesignImage,
       features: ["Responsive Design", "SEO Optimized", "Digital Marketing", "E-commerce Ready"],
       borderColor: "border-drivi-blue",
       iconBg: "bg-drivi-blue"
