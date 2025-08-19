@@ -21,7 +21,7 @@ export default function Footer() {
               Empowering small and medium businesses with AI-powered IT solutions. We're not just a vendor - we're your digital growth partner.
             </p>
             <div className="flex space-x-4">
-              <a href="#" className="bg-[#25D366] hover:bg-green-600 p-3 rounded-full transition-colors duration-300 touch-manipulation min-h-[44px] min-w-[44px] flex items-center justify-center">
+              <a href="https://wa.me/919832208259" target="_blank" rel="noopener noreferrer" className="bg-[#25D366] hover:bg-green-600 p-3 rounded-full transition-colors duration-300 touch-manipulation min-h-[44px] min-w-[44px] flex items-center justify-center">
                 <SiWhatsapp className="h-4 w-4 text-white" />
               </a>
               <a href="#" className="bg-[#1877F2] hover:bg-blue-700 p-3 rounded-full transition-colors duration-300 touch-manipulation min-h-[44px] min-w-[44px] flex items-center justify-center">

@@ -6,6 +6,7 @@ import { TooltipProvider } from "@/components/ui/tooltip";
 import Navigation from "@/components/layout/Navigation";
 import Footer from "@/components/layout/Footer";
 import Chatbot from "@/components/Chatbot";
+import WhatsAppFloat from "@/components/ui/whatsapp-float";
 import Home from "@/pages/Home";
 import Services from "@/pages/Services";
 import WhyChooseUs from "@/pages/WhyChooseUs";
@@ -33,6 +34,8 @@ function Router() {
       </main>
       <Footer />
       <Chatbot />
+      <WhatsAppFloat />
+      <Toaster />
     </div>
   );
 }

@@ -70,10 +70,10 @@ export default function Chatbot() {
       "Pricing depends on the scope of your project. Call us at 8390388389 for a personalized quote."
     ],
     contact: [
-      "You can reach us at drivi.ai@outlook.com or call 8390388389. We're here to help!",
-      "Contact Ram Kamal Roy directly at drivi.ai@outlook.com or 8390388389 for immediate assistance.",
-      "Get in touch: Email us at drivi.ai@outlook.com or call 8390388389 for quick support."
-    ],
+    "You can reach us at:\n📞 Phone: 8390388389\n📱 WhatsApp: 9832208259\n✉️ Email: drivi.ai@outlook.com\nWe respond within 2 hours!",
+    "Contact Drivi.AI:\n📞 Call: 8390388389\n📱 WhatsApp: 9832208259\n✉️ Email: drivi.ai@outlook.com\nOur team is here to help 24/7!",
+    "Get in touch:\n📞 8390388389\n📱 WhatsApp: 9832208259\n✉️ Email: drivi.ai@outlook.com\nReady to transform your business?"
+  ],
     founder: [
       "Ram Kamal Roy, our founder, has nearly 20 years of experience with leading organizations like ICICI, HSBC, Finastra, and Wipro Technologies.",
       "Our founder Ram Kamal Roy is from Durgapur and specializes in AI-enabled IT solutions for business growth.",
@@ -93,7 +93,7 @@ export default function Chatbot() {
 
   const getBotResponse = (userMessage: string): string => {
     const message = userMessage.toLowerCase();
-    
+
     if (message.includes('hello') || message.includes('hi') || message.includes('hey')) {
       return getRandomResponse('greetings');
     } else if (message.includes('service') || message.includes('what do you do') || message.includes('help with')) {
@@ -133,7 +133,7 @@ export default function Chatbot() {
       // Keep only last 6 messages to prevent UI overflow
       return newMessages.length > 6 ? newMessages.slice(-6) : newMessages;
     });
-    
+
     setInputValue("");
     setIsTyping(true);
 
@@ -145,7 +145,7 @@ export default function Chatbot() {
         isBot: true,
         timestamp: new Date()
       };
-      
+
       setMessages(prev => {
         const newMessages = [...prev, botResponse];
         // Keep only last 6 messages to prevent UI overflow
@@ -219,7 +219,7 @@ export default function Chatbot() {
                 <X className="h-4 w-4" />
               </Button>
             </CardHeader>
-            
+
             <CardContent className="flex-1 flex flex-col p-0 relative">
               {/* Messages Area */}
               <div 
@@ -258,7 +258,7 @@ export default function Chatbot() {
                     )}
                   </div>
                 ))}
-                
+
                 {isTyping && (
                   <div className="flex items-start space-x-2">
                     {messages.length <= 2 && (
@@ -281,7 +281,7 @@ export default function Chatbot() {
                 )}
                 <div ref={messagesEndRef} />
               </div>
-              
+
               {/* Input Area - Fixed Position */}
               <div className="p-3 border-t border-gray-200 dark:border-gray-700 bg-white dark:bg-gray-800 flex-shrink-0">
                 <div className="flex space-x-2 items-center">
