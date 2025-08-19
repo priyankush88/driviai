@@ -1,7 +1,7 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Palette, Receipt, Package, Brain, Check, Phone } from "lucide-react";
-import aiConsultingImage from "@assets/image_1755572816115.png";
+import aiConsultingImage from "@assets/image_1755573326616.png";
 import mobileAppImage from "@assets/generated_images/Mobile_app_development_workspace_ab41357e.png";
 import { Link } from "wouter";
 import AIBackground from "@/components/ui/ai-background";
