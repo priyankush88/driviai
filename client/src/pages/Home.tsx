@@ -7,6 +7,27 @@ import goldenProcessor from "@/assets/golden-processor.png";
 export default function Home() {
   return (
     <div>
+      {/* Limited Time Offer Banner */}
+      <section className="bg-gradient-to-r from-yellow-400 via-orange-400 to-red-400 py-4 relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-r from-yellow-300/20 via-orange-300/20 to-red-300/20 animate-pulse"></div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="text-center">
+            <div className="inline-flex items-center bg-red-600 text-white px-4 py-2 rounded-full text-sm font-black mb-2 animate-bounce">
+              🔥 LIMITED TIME OFFER 🔥
+            </div>
+            <h2 className="text-2xl md:text-3xl font-black text-gray-900 mb-2">
+              Get your first prototype website absolutely FREE! 
+              <span className="text-red-600"> Pay only when you love it!</span>
+            </h2>
+            <div className="flex justify-center items-center space-x-4 text-sm font-bold text-gray-800">
+              <span className="bg-white px-3 py-1 rounded-full shadow-lg">✅ Zero Risk</span>
+              <span className="bg-white px-3 py-1 rounded-full shadow-lg">⚡ 48 Hour Delivery</span>
+              <span className="bg-white px-3 py-1 rounded-full shadow-lg">💰 Pay Only If Satisfied</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Hero Section */}
       <section className="drivi-section-light py-20">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
