@@ -19,11 +19,6 @@ export default function Home() {
               Get your first prototype website absolutely FREE! 
               <span className="text-red-600"> Pay only when you love it!</span>
             </h2>
-            <div className="flex justify-center items-center space-x-4 text-sm font-bold text-gray-800">
-              <span className="bg-white px-3 py-1 rounded-full shadow-lg">✅ Zero Risk</span>
-              <span className="bg-white px-3 py-1 rounded-full shadow-lg">⚡ 48 Hour Delivery</span>
-              <span className="bg-white px-3 py-1 rounded-full shadow-lg">💰 Pay Only If Satisfied</span>
-            </div>
           </div>
         </div>
       </section>
