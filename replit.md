@@ -13,6 +13,8 @@ Preferred communication style: Simple, everyday language.
 - **AI Visual Elements**: Generated and integrated AI chip technology images with animated components
 - **Founder Profile**: Added Ram Kamal Roy's professional photo and enhanced about section
 - **Improved Accessibility**: Strengthened color contrast ratios and font weights for better readability
+- **Service Images Upgrade**: Replaced all service images with bright, engaging custom-generated visuals for better user engagement
+- **Chatbot Optimization**: Fixed input area visibility and implemented message limits to prevent UI overflow issues
 
 # System Architecture
 
