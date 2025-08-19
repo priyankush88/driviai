@@ -5,6 +5,7 @@ import aiConsultingImage from "@assets/image_1755573326616.png";
 import webDesignImage from "@assets/generated_images/Bright_web_design_workspace_c60a296e.png";
 import billingImage from "@assets/generated_images/Bright_billing_software_interface_b79a3474.png";
 import mobileAppImage from "@assets/generated_images/Bright_mobile_app_development_05a5f873.png";
+import driviLogo from "@assets/Logo_1755574066827.jpg";
 import { Link } from "wouter";
 import AIBackground from "@/components/ui/ai-background";
 
@@ -55,9 +56,16 @@ export default function Services() {
         <AIBackground />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="text-center mb-16">
-            <h1 className="text-4xl md:text-5xl font-black text-white mb-6">
-              Our <span className="text-drivi-orange font-black">Services</span>
-            </h1>
+            <div className="flex items-center justify-center mb-8">
+              <img 
+                src={driviLogo} 
+                alt="Drivi.AI Logo" 
+                className="w-16 h-16 object-contain mr-4"
+              />
+              <h1 className="text-4xl md:text-5xl font-black text-white">
+                Our <span className="text-drivi-orange font-black">Services</span>
+              </h1>
+            </div>
             <p className="text-xl text-gray-100 max-w-3xl mx-auto font-semibold">
               Comprehensive AI-powered IT solutions designed to accelerate your business growth
             </p>
