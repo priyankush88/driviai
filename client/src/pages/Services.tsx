@@ -1,46 +1,47 @@
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Palette, Receipt, Package, Brain, Check, Phone } from "lucide-react";
+import aiConsultingImage from "@/assets/ai-consulting-image.jpg";
 import { Link } from "wouter";
 import AIBackground from "@/components/ui/ai-background";
 
 export default function Services() {
   const services = [
     {
+      icon: <Brain className="h-8 w-8" />,
+      title: "AI Consulting",
+      description: "Transform your business with AI automation, chatbots, and intelligent workflows tailored to your industry.",
+      image: aiConsultingImage,
+      features: ["AI Chatbots", "Process Automation", "Predictive Analytics"],
+      borderColor: "border-purple-600",
+      iconBg: "bg-purple-600"
+    },
+    {
       icon: <Palette className="h-8 w-8" />,
-      title: "Web Design",
-      description: "Modern, responsive websites that convert visitors into customers. Static and dynamic solutions tailored to your business needs.",
+      title: "Web Design & Digital Marketing",
+      description: "Modern, responsive websites with integrated SEO and digital marketing strategies that convert visitors into customers.",
       image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
-      features: ["Responsive Design", "SEO Optimized", "E-commerce Ready"],
+      features: ["Responsive Design", "SEO Optimized", "Digital Marketing", "E-commerce Ready"],
       borderColor: "border-drivi-blue",
       iconBg: "bg-drivi-blue"
     },
     {
       icon: <Receipt className="h-8 w-8" />,
-      title: "Billing Software",
-      description: "Automated billing solutions with payment gateway integration, GST compliance, and smart invoice management.",
+      title: "Billing Software & Inventory Management",
+      description: "Integrated billing and inventory solutions with payment gateway integration, GST compliance, real-time tracking, and smart analytics.",
       image: "https://images.unsplash.com/photo-1563206767-5b18f218e8de?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
-      features: ["GST Compliant", "Auto Reminders", "Multi-Payment Gateway"],
+      features: ["GST Compliant", "Real-time Tracking", "Auto Reminders", "Smart Analytics"],
       borderColor: "border-drivi-orange",
       iconBg: "bg-drivi-orange"
     },
     {
       icon: <Package className="h-8 w-8" />,
-      title: "Inventory Management",
-      description: "Smart inventory tracking with real-time analytics, automated stock alerts, and demand forecasting.",
+      title: "Mobile App Development",
+      description: "Cross-platform mobile applications for iOS and Android with modern UI/UX design and seamless performance.",
       image: "https://images.unsplash.com/photo-1581092160562-40aa08e78837?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
-      features: ["Real-time Tracking", "Smart Alerts", "Analytics Dashboard"],
+      features: ["iOS & Android", "Cross-Platform", "Modern UI/UX", "Performance Optimized"],
       borderColor: "border-drivi-light-blue",
       iconBg: "bg-drivi-light-blue"
-    },
-    {
-      icon: <Brain className="h-8 w-8" />,
-      title: "AI Consulting",
-      description: "Transform your business with AI automation, chatbots, and intelligent workflows tailored to your industry.",
-      image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&h=250",
-      features: ["AI Chatbots", "Process Automation", "Predictive Analytics"],
-      borderColor: "border-purple-600",
-      iconBg: "bg-purple-600"
     }
   ];
 

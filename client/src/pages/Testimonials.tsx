@@ -6,61 +6,61 @@ import { Link } from "wouter";
 export default function Testimonials() {
   const testimonials = [
     {
-      name: "অনির্বাণ চট্টোপাধ্যায় (Anirban Chattopadhyay)",
+      name: "Anirban Chattopadhyay",
       business: "Owner, Spice Garden Restaurant, Kolkata",
       initials: "AC",
       rating: 5,
-      quote: "Drivi.AI এর billing software আমাদের efficiency 70% বাড়িয়েছে। AI chatbot 24/7 customer queries handle করে, আর আমাদের online orders তিনগুণ হয়েছে!",
+      quote: "Drivi.AI's billing software has increased our efficiency by 70%. The AI chatbot handles 24/7 customer queries, and our online orders have tripled!",
       result: "Revenue increased by 300% in 6 months",
       bgColor: "bg-drivi-blue",
       borderColor: "border-drivi-blue"
     },
     {
-      name: "প্রিয়া বন্দ্যোপাধ্যায় (Priya Bandyopadhyay)",
+      name: "Priya Bandyopadhyay",
       business: "Director, Fashion Junction, Siliguri",
       initials: "PB",
       rating: 5,
-      quote: "তাদের inventory management system উৎসবের সময় stock shortage থেকে আমাদের বাঁচিয়েছে। Real-time analytics দিয়ে আরো ভালো purchasing decisions নিতে পারছি।",
+      quote: "Their inventory management system saved us from stock shortages during festival season. Real-time analytics help us make much better purchasing decisions.",
       result: "Inventory efficiency improved by 85%",
       bgColor: "bg-drivi-orange",
       borderColor: "border-drivi-orange"
     },
     {
-      name: "সৌভিক দাস (Souvik Das)",
+      name: "Souvik Das",
       business: "CEO, TechCare Solutions, Durgapur",
       initials: "SD",
       rating: 5,
-      quote: "রাম সাহেব ঠিক 48 ঘন্টায় আমাদের website prototype deliver করেছিলেন। AI automation আমাদের পুরো customer onboarding process streamline করে দিয়েছে।",
+      quote: "Ram delivered our website prototype in exactly 48 hours. AI automation has streamlined our entire customer onboarding process.",
       result: "Customer acquisition cost reduced by 60%",
       bgColor: "bg-drivi-light-blue",
       borderColor: "border-drivi-light-blue"
     },
     {
-      name: "রুমা ঘোষ (Ruma Ghosh)",
+      name: "Ruma Ghosh",
       business: "Founder, Ayurvedic Wellness, Howrah",
       initials: "RG",
       rating: 5,
-      quote: "যে e-commerce website বানিয়ে দিয়েছে সেটা আমাদের জন্য নতুন market খুলে দিয়েছে। Instagram আর Facebook থেকে direct customers আসছে।",
+      quote: "The e-commerce website they built has opened new markets for us. We're getting direct customers from Instagram and Facebook.",
       result: "Online sales now 40% of total revenue",
       bgColor: "bg-green-500",
       borderColor: "border-green-500"
     },
     {
-      name: "অমিত মুখার্জী (Amit Mukhopadhyay)",
+      name: "Amit Mukhopadhyay",
       business: "Owner, Digital Print Hub, Asansol",
       initials: "AM",
       rating: 5,
-      quote: "24/7 support সত্যিই game-changer। যখনই কোন সমস্যা হয়, তাদের AI chatbot instant solution দেয় আর complex problems ঘন্টার মধ্যে সমাধান হয়ে যায়।",
+      quote: "24/7 support is truly a game-changer. Whenever there's any issue, their AI chatbot provides instant solutions and complex problems are resolved within hours.",
       result: "Zero downtime for 12 months straight",
       bgColor: "bg-purple-500",
       borderColor: "border-purple-500"
     },
     {
-      name: "নীলাদ্রি সরকার (Niladri Sarkar)",
+      name: "Niladri Sarkar",
       business: "MD, Eco Furniture Co., Malda",
       initials: "NS",
       rating: 5,
-      quote: "আমাদের furniture business এর জন্য একদম perfect customized solution দিয়েছে। Smart booking system আর payment integration customer experience কে seamless করে দিয়েছে।",
+      quote: "They provided a perfectly customized solution for our furniture business. The smart booking system and payment integration have made the customer experience seamless.",
       result: "Customer satisfaction score: 98%",
       bgColor: "bg-yellow-500",
       borderColor: "border-yellow-500"

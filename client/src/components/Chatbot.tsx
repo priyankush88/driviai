@@ -193,7 +193,7 @@ export default function Chatbot() {
                       message.isBot ? 'justify-start' : 'justify-end'
                     }`}
                   >
-                    {message.isBot && (
+                    {message.isBot && messages.length <= 2 && (
                       <div className="w-6 h-6 bg-white rounded-full flex items-center justify-center flex-shrink-0 border border-purple-300">
                         <img 
                           src={driviLogo} 
@@ -205,7 +205,7 @@ export default function Chatbot() {
                     <div
                       className={`max-w-xs p-2 rounded-lg text-sm ${
                         message.isBot
-                          ? 'bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 text-gray-900 dark:text-gray-100 border border-purple-200 dark:border-gray-600'
+                          ? `bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 text-gray-900 dark:text-gray-100 border border-purple-200 dark:border-gray-600 ${messages.length > 2 ? 'ml-8' : ''}`
                           : 'bg-gradient-to-r from-blue-500 to-cyan-500 text-white'
                       }`}
                     >
@@ -221,14 +221,16 @@ export default function Chatbot() {
                 
                 {isTyping && (
                   <div className="flex items-start space-x-2">
-                    <div className="w-6 h-6 bg-white rounded-full flex items-center justify-center flex-shrink-0 border border-purple-300">
-                      <img 
-                        src={driviLogo} 
-                        alt="Drivi.AI" 
-                        className="w-4 h-4 object-contain rounded-full"
-                      />
-                    </div>
-                    <div className="bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 border border-purple-200 dark:border-gray-600 p-2 rounded-lg text-sm">
+                    {messages.length <= 2 && (
+                      <div className="w-6 h-6 bg-white rounded-full flex items-center justify-center flex-shrink-0 border border-purple-300">
+                        <img 
+                          src={driviLogo} 
+                          alt="Drivi.AI" 
+                          className="w-4 h-4 object-contain rounded-full"
+                        />
+                      </div>
+                    )}
+                    <div className={`bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 border border-purple-200 dark:border-gray-600 p-2 rounded-lg text-sm ${messages.length > 2 ? 'ml-8' : ''}`}>
                       <div className="flex space-x-1">
                         <div className="w-2 h-2 bg-purple-400 rounded-full animate-bounce"></div>
                         <div className="w-2 h-2 bg-pink-400 rounded-full animate-bounce" style={{ animationDelay: '0.1s' }}></div>
