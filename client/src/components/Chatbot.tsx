@@ -207,7 +207,7 @@ export default function Chatbot() {
 
       {/* Chatbot Window */}
       {isOpen && (
-        <div className="fixed bottom-24 right-2 sm:right-6 w-[90vw] sm:w-80 max-w-sm h-[450px] z-40 animate-in slide-in-from-bottom-5 duration-300">
+        <div className="fixed bottom-24 right-2 sm:right-6 w-[95vw] sm:w-96 max-w-md h-[500px] z-40 animate-in slide-in-from-bottom-5 duration-300">
           <Card className="h-full flex flex-col shadow-2xl border-2 border-purple-500 overflow-hidden">
             <CardHeader className="bg-gradient-to-r from-purple-600 via-pink-600 to-red-600 text-white p-4 rounded-t-lg relative">
               <div className="flex items-center space-x-3 pr-8">
@@ -259,7 +259,7 @@ export default function Chatbot() {
                       </div>
                     )}
                     <div
-                      className={`max-w-[240px] p-2 rounded-lg text-sm break-words whitespace-pre-wrap ${
+                      className={`max-w-[280px] w-full p-3 rounded-lg text-sm break-words whitespace-pre-wrap ${
                         message.isBot
                           ? `bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 text-gray-900 dark:text-gray-100 border border-purple-200 dark:border-gray-600 ${messages.length > 2 ? 'ml-8' : ''}`
                           : 'bg-gradient-to-r from-blue-500 to-cyan-500 text-white'
@@ -267,14 +267,15 @@ export default function Chatbot() {
                     >
                       {message.text}
                       {message.buttons && (
-                        <div className="mt-3 grid grid-cols-1 gap-1">
+                        <div className="mt-3 space-y-2">
                           {message.buttons.map((button, index) => (
                             <Button
                               key={index}
                               size="sm"
                               variant="outline"
                               onClick={() => handleButtonClick(button)}
-                              className="text-xs h-6 border-purple-300 text-purple-700 hover:bg-purple-100 hover:border-purple-400 transition-colors duration-200"
+                              className="w-full text-xs h-8 border-purple-300 text-purple-700 hover:bg-purple-100 hover:border-purple-400 transition-colors duration-200 text-left justify-start px-2 whitespace-normal break-words"
+                              style={{ minHeight: '32px' }}
                             >
                               {button}
                             </Button>
