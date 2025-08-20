@@ -2,8 +2,7 @@ import { useState, useRef, useEffect } from "react";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";
-import { MessageCircle, X, Send, Bot, User, ChevronDown, ArrowRight } from "lucide-react";
-import { Link, useLocation } from "wouter";
+import { MessageCircle, X, Send, Bot, User, ChevronDown } from "lucide-react";
 import driviLogo from "@/assets/drivi-logo.jpg";
 
 interface Message {
@@ -35,8 +34,7 @@ export default function Chatbot() {
   const [isTyping, setIsTyping] = useState(false);
   const [showScrollButton, setShowScrollButton] = useState(false);
   const [chatState, setChatState] = useState<ChatState>({ step: 'business-type' });
-  const [showOfferPopup, setShowOfferPopup] = useState(false);
-  const [location] = useLocation();
+
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const messagesContainerRef = useRef<HTMLDivElement>(null);
 
@@ -65,17 +63,7 @@ export default function Chatbot() {
     }
   }, [messages]);
 
-  // Show offer popup after 4 seconds on homepage
-  useEffect(() => {
-    if (location === "/" || location === "") {
-      const timer = setTimeout(() => {
-        setShowOfferPopup(true);
-      }, 4000);
-      return () => clearTimeout(timer);
-    }
-  }, [location]);
-
-  // Popup stays until manually closed - no auto-hide timer
+  // Remove popup from chatbot - it will now be on logo instead
 
   const businessTypes = ['Retailer', 'Garments', 'eCommerce', 'Real-estate', 'Transportation', 'Logistics', 'Restaurant'];
   
@@ -197,51 +185,7 @@ export default function Chatbot() {
       {/* Chatbot Toggle Button */}
       <div className="fixed bottom-6 right-6 z-50">
         <div className="relative">
-          {/* Animated Offer Popup */}
-          {showOfferPopup && (
-            <div className="absolute bottom-20 right-0 z-50 animate-in slide-in-from-bottom-5 duration-500">
-              <div className="bg-gradient-to-r from-red-500 to-orange-500 text-white p-4 rounded-xl shadow-2xl min-w-[280px] max-w-[320px] border-2 border-white relative">
-                {/* Arrow pointing to chatbot */}
-                <div className="absolute -bottom-2 right-6 w-4 h-4 bg-red-500 transform rotate-45"></div>
-                
-                {/* Close button */}
-                <button 
-                  onClick={() => setShowOfferPopup(false)}
-                  className="absolute top-2 right-2 text-white hover:text-gray-200 transition-colors"
-                >
-                  <X className="h-4 w-4" />
-                </button>
 
-                <div className="text-center">
-                  <div className="mb-2">
-                    <span className="inline-block bg-yellow-400 text-red-600 px-3 py-1 rounded-full text-xs font-black animate-pulse">
-                      🔥 LIMITED OFFER 🔥
-                    </span>
-                  </div>
-                  <h3 className="text-lg font-black mb-2">
-                    Professional Website
-                  </h3>
-                  <div className="text-2xl font-black mb-2">
-                    ₹4,999/-
-                  </div>
-                  <p className="text-sm font-bold mb-2 text-yellow-100">
-                    Boost your Business in this Diwali and stay ahead
-                  </p>
-                  <p className="text-sm mb-3">
-                    No Hidden Costs • Fully Responsive
-                  </p>
-                  <Link href="/services">
-                    <Button 
-                      onClick={() => setShowOfferPopup(false)}
-                      className="bg-white text-red-600 hover:bg-gray-100 w-full text-sm py-2 font-bold rounded-lg transition-all duration-300 hover:scale-105"
-                    >
-                      Know More <ArrowRight className="ml-1 h-4 w-4" />
-                    </Button>
-                  </Link>
-                </div>
-              </div>
-            </div>
-          )}
 
           {/* 24x7 Label */}
           {!isOpen && (

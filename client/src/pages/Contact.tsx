@@ -76,7 +76,7 @@ This message was sent through the Drivi.AI contact form.
 
           <div className="grid lg:grid-cols-2 gap-12">
             {/* Contact Form */}
-            <Card className="shadow-xl">
+            <Card id="contact-form" className="shadow-xl">
               <CardHeader>
                 <CardTitle className="text-2xl font-bold text-drivi-blue">Send us a Message</CardTitle>
               </CardHeader>

@@ -74,7 +74,7 @@ export default function Services() {
       </section>
 
       {/* Exclusive Offer Section - Above Main Services */}
-      <section className="bg-gradient-to-br from-purple-600 via-blue-600 to-cyan-500 py-16 relative overflow-hidden">
+      <section id="exclusive-offer" className="bg-gradient-to-br from-purple-600 via-blue-600 to-cyan-500 py-16 relative overflow-hidden">
         <div className="absolute inset-0 bg-black bg-opacity-10"></div>
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <div className="bg-white bg-opacity-95 rounded-3xl p-10 text-center shadow-2xl border-4 border-white relative overflow-hidden">
@@ -109,10 +109,6 @@ export default function Services() {
                     </li>
                     <li className="flex items-center">
                       <span className="text-green-500 mr-2">•</span>
-                      Mobile & tablet optimization
-                    </li>
-                    <li className="flex items-center">
-                      <span className="text-green-500 mr-2">•</span>
                       Fast loading speed
                     </li>
                     <li className="flex items-center">
@@ -134,10 +130,6 @@ export default function Services() {
                     </li>
                     <li className="flex items-center">
                       <span className="text-orange-500 mr-2">•</span>
-                      Business email setup
-                    </li>
-                    <li className="flex items-center">
-                      <span className="text-orange-500 mr-2">•</span>
                       Google Analytics setup
                     </li>
                   </ul>
@@ -149,7 +141,7 @@ export default function Services() {
                 🚫 NO HIDDEN COSTS • 100% TRANSPARENT PRICING 🚫
               </div>
             </div>
-            <Link href="/contact">
+            <Link href="/contact#contact-form">
               <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white text-xl px-16 py-6 font-black rounded-full shadow-2xl transform hover:scale-110 transition-all duration-300 border-4 border-white">
                 🚀 Get Started for ₹4,999 Only!
               </Button>
