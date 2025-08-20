@@ -86,6 +86,11 @@ export default function Services() {
             <h2 className="text-3xl md:text-4xl font-black mb-4 text-gray-900">
               Limited Time Introductory Pricing!
             </h2>
+            <div className="mb-4">
+              <p className="text-lg font-bold text-purple-800 bg-yellow-200 inline-block px-4 py-2 rounded-full">
+                🪔 Boost your Business in this Diwali and stay ahead 🪔
+              </p>
+            </div>
             <div className="bg-gradient-to-r from-purple-50 to-blue-50 rounded-2xl p-8 mb-6 border-2 border-purple-200">
               <div className="mb-4">
                 <h3 className="text-2xl font-black text-purple-700 mb-4">Static Website Package</h3>

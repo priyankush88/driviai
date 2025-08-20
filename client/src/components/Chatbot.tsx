@@ -232,6 +232,9 @@ export default function Chatbot() {
                   <div className="text-2xl font-black mb-2">
                     ₹4,999/-
                   </div>
+                  <p className="text-sm font-bold mb-2 text-yellow-100">
+                    Boost your Business in this Diwali and stay ahead
+                  </p>
                   <p className="text-sm mb-3">
                     No Hidden Costs • Fully Responsive
                   </p>
