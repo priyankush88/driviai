@@ -73,7 +73,7 @@ export default function Footer() {
           </div>
           <div className="mt-4 flex justify-center items-center space-x-4 text-gray-400">
             <Phone className="h-4 w-4" />
-            <span>9832208259 | 9614400500</span>
+            <span>9832208259</span>
             <Mail className="h-4 w-4" />
             <span>drivi.ai@outlook.com</span>
           </div>

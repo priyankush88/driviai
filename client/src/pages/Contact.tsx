@@ -173,7 +173,7 @@ I would like to get a free consultation. Please contact me!`);
                     </div>
                     <div>
                       <h4 className="font-semibold mb-1">Phone</h4>
-                      <p className="text-blue-100">9832208259 | 9614400500</p>
+                      <p className="text-blue-100">9832208259</p>
                       <p className="text-sm text-blue-200">Available 24/7 for urgent issues</p>
                     </div>
                   </div>
