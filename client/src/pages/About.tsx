@@ -58,17 +58,17 @@ export default function About() {
             </div>
 
             <div className="text-white space-y-6">
-              <h2 className="text-4xl font-black">AI-Powered <span className="text-drivi-orange">Business Revolution</span></h2>
+              <h2 className="text-4xl font-black">Meet Our <span className="text-drivi-orange">Experienced Founders</span></h2>
               
               <div className="space-y-4 text-lg text-gray-100 font-medium">
                 <p>
-                  Drivi.AI harnesses the power of artificial intelligence to transform businesses across multiple industries - from retail and eCommerce to real estate and logistics. Our intelligent solutions adapt to your specific business needs and industry requirements.
+                  Our founders bring nearly two decades of combined experience in AI, technology innovation, and business transformation. Having worked with industry leaders across banking, fintech, and enterprise software, they understand the real challenges small and medium businesses face in today's digital landscape.
                 </p>
                 <p>
-                  Whether you're a retailer looking to optimize inventory, a restaurant wanting to streamline operations, or a logistics company needing route optimization, our AI-driven approach delivers measurable results. We combine cutting-edge technology with deep industry understanding to create solutions that actually work.
+                  With extensive expertise from organizations like ICICI, HSBC Technologies, Finastra, and Wipro Technologies, our leadership team has mastered the art of translating complex AI solutions into practical, profitable business tools. This deep industry knowledge allows us to deliver solutions that actually work for your specific business needs.
                 </p>
                 <p>
-                  Our mission is simple: to make advanced AI technology accessible and profitable for businesses of all sizes. We don't just build software - we create intelligent systems that grow with your business and continuously optimize performance based on real-world data.
+                  At Drivi.AI, we don't just build software - we create intelligent business partnerships. Our founders' vision is to make advanced AI technology accessible and affordable for businesses of all sizes, helping you compete with larger enterprises using the same cutting-edge tools they rely on.
                 </p>
               </div>
 

@@ -100,7 +100,24 @@ export default function Services() {
             ))}
           </div>
 
-          <div className="text-center mt-16">
+          {/* Limited Time Offer Banner */}
+          <div className="mt-16 bg-gradient-to-r from-red-500 to-orange-500 rounded-2xl p-8 text-center text-white shadow-2xl">
+            <div className="mb-4">
+              <span className="inline-block bg-yellow-400 text-red-600 px-4 py-2 rounded-full text-sm font-black animate-pulse">
+                ⚡ FLASH OFFER ⚡
+              </span>
+            </div>
+            <h3 className="text-2xl font-black mb-4">Limited Time Introductory Offer!</h3>
+            <p className="text-xl font-bold mb-4">Static Website Just ₹4,999/-</p>
+            <p className="text-lg mb-6">Professional • Responsive • SEO Ready • No Hidden Costs</p>
+            <Link href="/contact">
+              <Button className="bg-white text-red-600 hover:bg-gray-100 text-lg px-10 py-4 font-black rounded-full shadow-xl">
+                Get Started Today!
+              </Button>
+            </Link>
+          </div>
+
+          <div className="text-center mt-8">
             <Link href="/contact">
               <Button className="drivi-gradient-button-orange text-lg px-10 py-4">
                 <Phone className="mr-2 h-5 w-5" />

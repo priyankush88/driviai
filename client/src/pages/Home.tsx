@@ -219,6 +219,64 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Limited Time Offer Section */}
+      <section className="bg-gradient-to-r from-red-600 via-orange-600 to-yellow-500 py-16 relative overflow-hidden">
+        <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+        <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="bg-white bg-opacity-20 rounded-2xl p-8 backdrop-blur-sm border border-white border-opacity-30">
+            <div className="mb-4">
+              <span className="inline-block bg-red-500 text-white px-4 py-2 rounded-full text-sm font-bold animate-bounce">
+                🔥 LIMITED TIME OFFER 🔥
+              </span>
+            </div>
+            <h2 className="text-3xl md:text-4xl font-black text-white mb-4">
+              Get Your Professional Website Today!
+            </h2>
+            <p className="text-xl text-white font-bold mb-6">
+              Static Website Starting at Just ₹4,999/-
+            </p>
+            <div className="bg-white bg-opacity-90 rounded-xl p-6 mb-6">
+              <h3 className="text-2xl font-black text-gray-900 mb-4">What You Get:</h3>
+              <ul className="text-left text-gray-800 space-y-2 font-semibold max-w-md mx-auto">
+                <li className="flex items-center">
+                  <span className="text-green-500 mr-3">✓</span>
+                  Professional responsive design
+                </li>
+                <li className="flex items-center">
+                  <span className="text-green-500 mr-3">✓</span>
+                  Mobile-optimized layout
+                </li>
+                <li className="flex items-center">
+                  <span className="text-green-500 mr-3">✓</span>
+                  Fast loading & SEO ready
+                </li>
+                <li className="flex items-center">
+                  <span className="text-green-500 mr-3">✓</span>
+                  Contact forms & business info
+                </li>
+                <li className="flex items-center">
+                  <span className="text-green-500 mr-3">✓</span>
+                  3 months free support
+                </li>
+              </ul>
+            </div>
+            <div className="text-white font-bold text-lg mb-6">
+              <span className="line-through opacity-70">₹15,000</span> 
+              <span className="text-3xl ml-4">₹4,999/-</span>
+              <div className="text-sm mt-2">No Hidden Costs • Complete Transparency</div>
+            </div>
+            <Link href="/contact">
+              <Button className="bg-white text-red-600 hover:bg-gray-100 text-xl px-12 py-6 font-black rounded-full shadow-2xl transform hover:scale-105 transition-all duration-300">
+                🚀 Claim This Offer Now!
+              </Button>
+            </Link>
+            <p className="text-white text-sm mt-4 opacity-90">
+              * Offer valid for new customers only. Limited time availability.
+            </p>
+          </div>
+        </div>
+      </section>
+
       {/* Call to Action Section */}
       <section className="drivi-section-light py-20">
         <div className="max-w-4xl mx-auto text-center px-4 sm:px-6 lg:px-8">
