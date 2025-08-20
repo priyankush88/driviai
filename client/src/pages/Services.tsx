@@ -166,6 +166,61 @@ export default function Services() {
               </p>
             </div>
           </div>
+
+          {/* Additional Limited Time Offer Section */}
+          <div className="mt-16 bg-gradient-to-br from-purple-600 via-blue-600 to-cyan-500 rounded-3xl p-10 text-center text-white shadow-2xl border-4 border-white relative overflow-hidden">
+            <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+            <div className="relative z-10">
+              <div className="mb-6">
+                <span className="inline-block bg-yellow-400 text-purple-800 px-6 py-3 rounded-full text-lg font-black animate-bounce shadow-lg">
+                  🎯 EXCLUSIVE WEB OFFER 🎯
+                </span>
+              </div>
+              <h3 className="text-3xl md:text-4xl font-black mb-4">
+                Limited Time Introductory Pricing!
+              </h3>
+              <div className="bg-white bg-opacity-95 rounded-2xl p-8 mb-6 text-gray-900">
+                <div className="mb-4">
+                  <h4 className="text-2xl font-black text-purple-700 mb-4">Static Website Package</h4>
+                  <div className="text-center">
+                    <span className="text-4xl font-black text-red-600">₹4,999/-</span>
+                    <span className="text-lg text-gray-600 ml-2 line-through">₹15,000</span>
+                  </div>
+                </div>
+                <div className="grid md:grid-cols-2 gap-4 text-left">
+                  <div>
+                    <h5 className="font-bold text-purple-700 mb-2">✨ What's Included:</h5>
+                    <ul className="space-y-1 text-sm">
+                      <li>• Professional responsive design</li>
+                      <li>• Mobile & tablet optimization</li>
+                      <li>• Fast loading speed</li>
+                      <li>• SEO-ready structure</li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h5 className="font-bold text-purple-700 mb-2">🎁 Free Bonuses:</h5>
+                    <ul className="space-y-1 text-sm">
+                      <li>• Contact forms & integration</li>
+                      <li>• 3 months free support</li>
+                      <li>• Business email setup</li>
+                      <li>• Google Analytics setup</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div className="text-xl font-bold mb-6">
+                <div className="text-yellow-300">🚫 NO HIDDEN COSTS • 100% TRANSPARENT PRICING 🚫</div>
+              </div>
+              <Link href="/contact">
+                <Button className="bg-yellow-400 text-purple-800 hover:bg-yellow-300 text-xl px-16 py-6 font-black rounded-full shadow-2xl transform hover:scale-110 transition-all duration-300 border-2 border-white">
+                  🚀 Get Started for ₹4,999 Only!
+                </Button>
+              </Link>
+              <p className="text-white text-sm mt-4 opacity-90">
+                ⏰ Limited time offer • New customers only • Call 9832208259 to claim
+              </p>
+            </div>
+          </div>
         </div>
       </section>
     </div>
