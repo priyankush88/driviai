@@ -97,10 +97,10 @@ export default function Navigation() {
                 
                 {/* Animated Offer Popup */}
                 {showOfferPopup && (
-                  <div className="fixed top-24 right-8 z-50 animate-logoToPopup">
+                  <div className="fixed top-16 left-4 z-50 animate-logoToPopup">
                     <div className="bg-gradient-to-r from-red-500 to-orange-500 text-white p-4 rounded-xl shadow-2xl min-w-[280px] max-w-[320px] border-2 border-white relative animate-professionalBounce">
-                      {/* Arrow pointing left */}
-                      <div className="absolute top-6 -left-2 w-4 h-4 bg-red-500 rotate-45 animate-arrowGlow"></div>
+                      {/* Arrow pointing right towards the main content */}
+                      <div className="absolute top-6 -right-2 w-4 h-4 bg-red-500 rotate-45 animate-arrowGlow"></div>
                       
                       {/* Close button */}
                       <button 
