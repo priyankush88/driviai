@@ -20,18 +20,40 @@ export default function Contact() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // TODO: Implement form submission logic
+    
+    // Create mailto link with form data
+    const subject = encodeURIComponent(`New Contact Form Submission from ${formData.name}`);
+    const body = encodeURIComponent(`
+Name: ${formData.name}
+Email: ${formData.email}
+Phone: ${formData.phone}
+Business Type: ${formData.businessType}
+Message: ${formData.message}
+
+---
+This message was sent through the Drivi.AI contact form.
+    `);
+    
+    const mailtoLink = `mailto:drivi.ai@outlook.com?subject=${subject}&body=${body}`;
+    
+    // Open default email client
+    window.open(mailtoLink, '_self');
+    
     toast({
-      title: "Message Sent!",
-      description: "Thank you for your message! We will get back to you within 2 hours.",
+      title: "Opening Email Client",
+      description: "Your default email client will open with the message pre-filled. Send it to reach us at drivi.ai@outlook.com",
     });
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      businessType: "",
-      message: ""
-    });
+    
+    // Clear form after a short delay
+    setTimeout(() => {
+      setFormData({
+        name: "",
+        email: "",
+        phone: "",
+        businessType: "",
+        message: ""
+      });
+    }, 1000);
   };
 
   const handleInputChange = (field: string, value: string) => {

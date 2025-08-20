@@ -75,15 +75,7 @@ export default function Chatbot() {
     }
   }, [location]);
 
-  // Auto-hide popup after 12 seconds
-  useEffect(() => {
-    if (showOfferPopup) {
-      const timer = setTimeout(() => {
-        setShowOfferPopup(false);
-      }, 12000);
-      return () => clearTimeout(timer);
-    }
-  }, [showOfferPopup]);
+  // Popup stays until manually closed - no auto-hide timer
 
   const businessTypes = ['Retailer', 'Garments', 'eCommerce', 'Real-estate', 'Transportation', 'Logistics', 'Restaurant'];
   
