@@ -1,14 +1,35 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link, useLocation } from "wouter";
-import { Menu, X, Microchip } from "lucide-react";
+import { Menu, X, Microchip, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import logoUrl from "@/assets/logo.jpg";
 
 export default function Navigation() {
   const [isOpen, setIsOpen] = useState(false);
   const [location] = useLocation();
+  const [showOfferPopup, setShowOfferPopup] = useState(false);
 
   const toggleMenu = () => setIsOpen(!isOpen);
+
+  // Show offer popup after 3 seconds on homepage
+  useEffect(() => {
+    if (location === "/" || location === "") {
+      const timer = setTimeout(() => {
+        setShowOfferPopup(true);
+      }, 3000);
+      return () => clearTimeout(timer);
+    }
+  }, [location]);
+
+  // Auto-hide popup after 10 seconds
+  useEffect(() => {
+    if (showOfferPopup) {
+      const timer = setTimeout(() => {
+        setShowOfferPopup(false);
+      }, 10000);
+      return () => clearTimeout(timer);
+    }
+  }, [showOfferPopup]);
 
   const navLinks = [
     { href: "/", label: "Home" },
@@ -32,6 +53,49 @@ export default function Navigation() {
                   className="h-12 w-auto object-contain animate-rotate-slow"
                 />
                 <div className="absolute inset-0 bg-gradient-to-r from-drivi-blue/20 to-drivi-orange/20 rounded-full animate-pulse"></div>
+                
+                {/* Animated Offer Popup */}
+                {showOfferPopup && (
+                  <div className="absolute top-12 left-0 z-50 animate-in slide-in-from-top-2 duration-500">
+                    <div className="bg-gradient-to-r from-red-500 to-orange-500 text-white p-4 rounded-xl shadow-2xl min-w-[280px] max-w-[320px] border-2 border-white relative">
+                      {/* Arrow pointing to logo */}
+                      <div className="absolute -top-2 left-6 w-4 h-4 bg-red-500 transform rotate-45"></div>
+                      
+                      {/* Close button */}
+                      <button 
+                        onClick={() => setShowOfferPopup(false)}
+                        className="absolute top-2 right-2 text-white hover:text-gray-200 transition-colors"
+                      >
+                        <X className="h-4 w-4" />
+                      </button>
+
+                      <div className="text-center">
+                        <div className="mb-2">
+                          <span className="inline-block bg-yellow-400 text-red-600 px-3 py-1 rounded-full text-xs font-black animate-pulse">
+                            🔥 LIMITED OFFER 🔥
+                          </span>
+                        </div>
+                        <h3 className="text-lg font-black mb-2">
+                          Professional Website
+                        </h3>
+                        <div className="text-2xl font-black mb-2">
+                          ₹4,999/-
+                        </div>
+                        <p className="text-sm mb-3">
+                          No Hidden Costs • Fully Responsive
+                        </p>
+                        <Link href="/services">
+                          <Button 
+                            onClick={() => setShowOfferPopup(false)}
+                            className="bg-white text-red-600 hover:bg-gray-100 w-full text-sm py-2 font-bold rounded-lg transition-all duration-300 hover:scale-105"
+                          >
+                            Know More <ArrowRight className="ml-1 h-4 w-4" />
+                          </Button>
+                        </Link>
+                      </div>
+                    </div>
+                  </div>
+                )}
               </div>
               <span className="ml-3 text-2xl font-bold drivi-gradient-text animate-gradient">Drivi.AI</span>
             </Link>
