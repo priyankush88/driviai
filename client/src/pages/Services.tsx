@@ -70,6 +70,103 @@ export default function Services() {
               Comprehensive AI-powered IT solutions designed to accelerate your business growth
             </p>
           </div>
+        </div>
+      </section>
+
+      {/* Exclusive Offer Section - Above Main Services */}
+      <section className="bg-gradient-to-br from-purple-600 via-blue-600 to-cyan-500 py-16 relative overflow-hidden">
+        <div className="absolute inset-0 bg-black bg-opacity-10"></div>
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+          <div className="bg-white bg-opacity-95 rounded-3xl p-10 text-center shadow-2xl border-4 border-white relative overflow-hidden">
+            <div className="mb-6">
+              <span className="inline-block bg-yellow-400 text-purple-800 px-6 py-3 rounded-full text-lg font-black animate-bounce shadow-lg">
+                🎯 EXCLUSIVE WEB OFFER 🎯
+              </span>
+            </div>
+            <h2 className="text-3xl md:text-4xl font-black mb-4 text-gray-900">
+              Limited Time Introductory Pricing!
+            </h2>
+            <div className="bg-gradient-to-r from-purple-50 to-blue-50 rounded-2xl p-8 mb-6 border-2 border-purple-200">
+              <div className="mb-4">
+                <h3 className="text-2xl font-black text-purple-700 mb-4">Static Website Package</h3>
+                <div className="text-center">
+                  <span className="text-5xl font-black text-red-600">₹4,999/-</span>
+                  <span className="text-xl text-gray-600 ml-3 line-through">₹15,000</span>
+                </div>
+              </div>
+              <div className="grid md:grid-cols-2 gap-6 text-left">
+                <div>
+                  <h4 className="font-bold text-purple-700 mb-3 text-lg">✨ What's Included:</h4>
+                  <ul className="space-y-2 text-gray-700">
+                    <li className="flex items-center">
+                      <span className="text-green-500 mr-2">•</span>
+                      Professional responsive design
+                    </li>
+                    <li className="flex items-center">
+                      <span className="text-green-500 mr-2">•</span>
+                      Mobile & tablet optimization
+                    </li>
+                    <li className="flex items-center">
+                      <span className="text-green-500 mr-2">•</span>
+                      Fast loading speed
+                    </li>
+                    <li className="flex items-center">
+                      <span className="text-green-500 mr-2">•</span>
+                      SEO-ready structure
+                    </li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 className="font-bold text-purple-700 mb-3 text-lg">🎁 Free Bonuses:</h4>
+                  <ul className="space-y-2 text-gray-700">
+                    <li className="flex items-center">
+                      <span className="text-orange-500 mr-2">•</span>
+                      Contact forms & integration
+                    </li>
+                    <li className="flex items-center">
+                      <span className="text-orange-500 mr-2">•</span>
+                      3 months free support
+                    </li>
+                    <li className="flex items-center">
+                      <span className="text-orange-500 mr-2">•</span>
+                      Business email setup
+                    </li>
+                    <li className="flex items-center">
+                      <span className="text-orange-500 mr-2">•</span>
+                      Google Analytics setup
+                    </li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <div className="text-2xl font-bold mb-6 text-purple-700">
+              <div className="bg-gradient-to-r from-red-500 to-orange-500 text-white px-6 py-3 rounded-full inline-block">
+                🚫 NO HIDDEN COSTS • 100% TRANSPARENT PRICING 🚫
+              </div>
+            </div>
+            <Link href="/contact">
+              <Button className="bg-gradient-to-r from-purple-600 to-blue-600 hover:from-purple-700 hover:to-blue-700 text-white text-xl px-16 py-6 font-black rounded-full shadow-2xl transform hover:scale-110 transition-all duration-300 border-4 border-white">
+                🚀 Get Started for ₹4,999 Only!
+              </Button>
+            </Link>
+            <p className="text-gray-600 text-sm mt-4">
+              ⏰ Limited time offer • New customers only • Call 9832208259 to claim
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* Main Services Section */}
+      <section className="drivi-section-light py-20">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
+              Our <span className="text-drivi-orange font-black">AI-Powered Services</span>
+            </h2>
+            <p className="text-xl text-gray-900 dark:text-gray-100 max-w-3xl mx-auto font-semibold">
+              Comprehensive AI-powered IT solutions designed to accelerate your business growth
+            </p>
+          </div>
           
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
             {services.map((service, index) => (
@@ -167,60 +264,7 @@ export default function Services() {
             </div>
           </div>
 
-          {/* Additional Limited Time Offer Section */}
-          <div className="mt-16 bg-gradient-to-br from-purple-600 via-blue-600 to-cyan-500 rounded-3xl p-10 text-center text-white shadow-2xl border-4 border-white relative overflow-hidden">
-            <div className="absolute inset-0 bg-black bg-opacity-10"></div>
-            <div className="relative z-10">
-              <div className="mb-6">
-                <span className="inline-block bg-yellow-400 text-purple-800 px-6 py-3 rounded-full text-lg font-black animate-bounce shadow-lg">
-                  🎯 EXCLUSIVE WEB OFFER 🎯
-                </span>
-              </div>
-              <h3 className="text-3xl md:text-4xl font-black mb-4">
-                Limited Time Introductory Pricing!
-              </h3>
-              <div className="bg-white bg-opacity-95 rounded-2xl p-8 mb-6 text-gray-900">
-                <div className="mb-4">
-                  <h4 className="text-2xl font-black text-purple-700 mb-4">Static Website Package</h4>
-                  <div className="text-center">
-                    <span className="text-4xl font-black text-red-600">₹4,999/-</span>
-                    <span className="text-lg text-gray-600 ml-2 line-through">₹15,000</span>
-                  </div>
-                </div>
-                <div className="grid md:grid-cols-2 gap-4 text-left">
-                  <div>
-                    <h5 className="font-bold text-purple-700 mb-2">✨ What's Included:</h5>
-                    <ul className="space-y-1 text-sm">
-                      <li>• Professional responsive design</li>
-                      <li>• Mobile & tablet optimization</li>
-                      <li>• Fast loading speed</li>
-                      <li>• SEO-ready structure</li>
-                    </ul>
-                  </div>
-                  <div>
-                    <h5 className="font-bold text-purple-700 mb-2">🎁 Free Bonuses:</h5>
-                    <ul className="space-y-1 text-sm">
-                      <li>• Contact forms & integration</li>
-                      <li>• 3 months free support</li>
-                      <li>• Business email setup</li>
-                      <li>• Google Analytics setup</li>
-                    </ul>
-                  </div>
-                </div>
-              </div>
-              <div className="text-xl font-bold mb-6">
-                <div className="text-yellow-300">🚫 NO HIDDEN COSTS • 100% TRANSPARENT PRICING 🚫</div>
-              </div>
-              <Link href="/contact">
-                <Button className="bg-yellow-400 text-purple-800 hover:bg-yellow-300 text-xl px-16 py-6 font-black rounded-full shadow-2xl transform hover:scale-110 transition-all duration-300 border-2 border-white">
-                  🚀 Get Started for ₹4,999 Only!
-                </Button>
-              </Link>
-              <p className="text-white text-sm mt-4 opacity-90">
-                ⏰ Limited time offer • New customers only • Call 9832208259 to claim
-              </p>
-            </div>
-          </div>
+
         </div>
       </section>
     </div>
