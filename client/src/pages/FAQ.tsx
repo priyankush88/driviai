@@ -117,7 +117,7 @@ export default function FAQ() {
             <Link href="/contact">
               <Button className="drivi-gradient-button text-lg px-10 py-4">
                 <Phone className="mr-2 h-5 w-5" />
-                Call for Instant Answers: 8390388389
+                Call for Instant Answers: 9832208259
               </Button>
             </Link>
             <Link href="/contact">

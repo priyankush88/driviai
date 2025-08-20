@@ -10,6 +10,13 @@ interface Message {
   text: string;
   isBot: boolean;
   timestamp: Date;
+  buttons?: string[];
+}
+
+interface ChatState {
+  step: 'welcome' | 'business-type' | 'requirements' | 'complete';
+  businessType?: string;
+  requirement?: string;
 }
 
 export default function Chatbot() {
@@ -17,14 +24,16 @@ export default function Chatbot() {
   const [messages, setMessages] = useState<Message[]>([
     {
       id: 1,
-      text: "Welcome to Ask Drivi.AI! I'm your AI assistant ready to help with web design, billing software, inventory management, and AI consulting. How can I assist you today?",
+      text: "Welcome to Drivi.AI! 🚀 I'm here to help you find the perfect AI-powered solution for your business. Let's start by understanding your business type:",
       isBot: true,
-      timestamp: new Date()
+      timestamp: new Date(),
+      buttons: ['Retailer', 'Garments', 'eCommerce', 'Real-estate', 'Transportation', 'Logistics', 'Restaurant']
     }
   ]);
   const [inputValue, setInputValue] = useState("");
   const [isTyping, setIsTyping] = useState(false);
   const [showScrollButton, setShowScrollButton] = useState(false);
+  const [chatState, setChatState] = useState<ChatState>({ step: 'business-type' });
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const messagesContainerRef = useRef<HTMLDivElement>(null);
 
@@ -53,68 +62,75 @@ export default function Chatbot() {
     }
   }, [messages]);
 
-  const botResponses = {
-    greetings: [
-      "Hello! Welcome to Drivi.AI. How can I assist you today?",
-      "Hi there! I'm here to help you with our AI-powered solutions.",
-      "Welcome! What can I tell you about Drivi.AI's services?"
-    ],
-    services: [
-      "We offer web design, billing software, inventory management, and AI consulting services for small and medium businesses.",
-      "Our main services include custom web development, automated billing systems, smart inventory management, and AI integration consulting.",
-      "Drivi.AI specializes in AI-powered solutions: website development, billing automation, inventory systems, and business consulting."
-    ],
-    pricing: [
-      "Our pricing varies based on your specific needs. Would you like to schedule a consultation to discuss your requirements?",
-      "We offer competitive pricing tailored to small and medium businesses. Contact us at drivi.ai@outlook.com for a custom quote.",
-      "Pricing depends on the scope of your project. Call us at 8390388389 for a personalized quote."
-    ],
-    contact: [
-    "You can reach us at:\n📞 Phone: 8390388389\n📱 WhatsApp: 9832208259\n✉️ Email: drivi.ai@outlook.com\nWe respond within 2 hours!",
-    "Contact Drivi.AI:\n📞 Call: 8390388389\n📱 WhatsApp: 9832208259\n✉️ Email: drivi.ai@outlook.com\nOur team is here to help 24/7!",
-    "Get in touch:\n📞 8390388389\n📱 WhatsApp: 9832208259\n✉️ Email: drivi.ai@outlook.com\nReady to transform your business?"
-  ],
-    founder: [
-      "Ram Kamal Roy, our founder, has nearly 20 years of experience with leading organizations like ICICI, HSBC, Finastra, and Wipro Technologies.",
-      "Our founder Ram Kamal Roy is from Durgapur and specializes in AI-enabled IT solutions for business growth.",
-      "Ram Kamal Roy founded Drivi.AI to help small and medium businesses grow through intelligent technology solutions."
-    ],
-    default: [
-      "That's a great question! For detailed information, please contact us at drivi.ai@outlook.com or call 8390388389.",
-      "I'd be happy to connect you with our team for more specific details. Reach us at drivi.ai@outlook.com",
-      "For comprehensive answers, our experts are available at 8390388389 or drivi.ai@outlook.com"
-    ]
+  const businessTypes = ['Retailer', 'Garments', 'eCommerce', 'Real-estate', 'Transportation', 'Logistics', 'Restaurant'];
+  
+  const requirements = [
+    'Static Website',
+    'Dynamic website', 
+    'Interactive website with live Chatbot support',
+    'Multiple system integration',
+    'Customised Solutions for your business',
+    'Have specific problems to get addressed in a consultative mode'
+  ];
+
+  const handleButtonClick = (buttonText: string) => {
+    const userMessage: Message = {
+      id: Date.now(),
+      text: buttonText,
+      isBot: false,
+      timestamp: new Date()
+    };
+
+    setMessages(prev => {
+      const newMessages = [...prev, userMessage];
+      return newMessages.length > 6 ? newMessages.slice(-6) : newMessages;
+    });
+
+    setIsTyping(true);
+
+    setTimeout(() => {
+      let botResponse: Message;
+      
+      if (chatState.step === 'business-type') {
+        setChatState({ step: 'requirements', businessType: buttonText });
+        botResponse = {
+          id: Date.now() + 1,
+          text: `Great choice! For ${buttonText} businesses, what type of solution are you looking for?`,
+          isBot: true,
+          timestamp: new Date(),
+          buttons: requirements
+        };
+      } else if (chatState.step === 'requirements') {
+        setChatState({ step: 'complete', businessType: chatState.businessType, requirement: buttonText });
+        botResponse = {
+          id: Date.now() + 1,
+          text: `Perfect! For ${chatState.businessType} business with ${buttonText}, I'll connect you with our specialist team.\n\n📞 Call: 9832208259 | 9614400500\n📱 WhatsApp: 9832208259\n✉️ Email: drivi.ai@outlook.com\n\nOur experts will contact you within 2 hours to discuss your specific requirements!`,
+          isBot: true,
+          timestamp: new Date()
+        };
+      } else {
+        botResponse = {
+          id: Date.now() + 1,
+          text: "Thank you for your interest! Our team will contact you shortly.",
+          isBot: true,
+          timestamp: new Date()
+        };
+      }
+
+      setMessages(prev => {
+        const newMessages = [...prev, botResponse];
+        return newMessages.length > 6 ? newMessages.slice(-6) : newMessages;
+      });
+      setIsTyping(false);
+    }, 1000);
   };
 
-  const getRandomResponse = (category: keyof typeof botResponses) => {
-    const responses = botResponses[category];
-    return responses[Math.floor(Math.random() * responses.length)];
-  };
-
-  const getBotResponse = (userMessage: string): string => {
-    const message = userMessage.toLowerCase();
-
-    if (message.includes('hello') || message.includes('hi') || message.includes('hey')) {
-      return getRandomResponse('greetings');
-    } else if (message.includes('service') || message.includes('what do you do') || message.includes('help with')) {
-      return getRandomResponse('services');
-    } else if (message.includes('price') || message.includes('cost') || message.includes('quote')) {
-      return getRandomResponse('pricing');
-    } else if (message.includes('contact') || message.includes('phone') || message.includes('email')) {
-      return getRandomResponse('contact');
-    } else if (message.includes('founder') || message.includes('ram kamal') || message.includes('ceo')) {
-      return getRandomResponse('founder');
-    } else if (message.includes('web') || message.includes('website')) {
-      return "We create stunning, AI-powered websites that help businesses grow. Our web solutions are fast, intelligent, and user-friendly.";
-    } else if (message.includes('billing') || message.includes('invoice')) {
-      return "Our automated billing software streamlines your invoicing process with AI-powered features for faster, error-free billing.";
-    } else if (message.includes('inventory')) {
-      return "Our smart inventory management system uses AI to optimize stock levels, predict demand, and reduce operational costs.";
-    } else if (message.includes('ai') || message.includes('artificial intelligence')) {
-      return "We integrate AI into your business processes to automate tasks, improve efficiency, and drive growth. From chatbots to predictive analytics!";
-    } else {
-      return getRandomResponse('default');
+  const getBotResponse = (userInput: string): string => {
+    if (chatState.step === 'complete') {
+      return "Our team will contact you shortly! For immediate assistance, call 9832208259 or WhatsApp us.";
     }
+    
+    return "Please select one of the options above to help me assist you better!";
   };
 
   const handleSendMessage = () => {
@@ -243,13 +259,28 @@ export default function Chatbot() {
                       </div>
                     )}
                     <div
-                      className={`max-w-[200px] p-2 rounded-lg text-sm break-words whitespace-pre-wrap ${
+                      className={`max-w-[240px] p-2 rounded-lg text-sm break-words whitespace-pre-wrap ${
                         message.isBot
                           ? `bg-gradient-to-r from-purple-50 to-pink-50 dark:from-gray-800 dark:to-gray-700 text-gray-900 dark:text-gray-100 border border-purple-200 dark:border-gray-600 ${messages.length > 2 ? 'ml-8' : ''}`
                           : 'bg-gradient-to-r from-blue-500 to-cyan-500 text-white'
                       }`}
                     >
                       {message.text}
+                      {message.buttons && (
+                        <div className="mt-3 grid grid-cols-1 gap-1">
+                          {message.buttons.map((button, index) => (
+                            <Button
+                              key={index}
+                              size="sm"
+                              variant="outline"
+                              onClick={() => handleButtonClick(button)}
+                              className="text-xs h-6 border-purple-300 text-purple-700 hover:bg-purple-100 hover:border-purple-400 transition-colors duration-200"
+                            >
+                              {button}
+                            </Button>
+                          ))}
+                        </div>
+                      )}
                     </div>
                     {!message.isBot && (
                       <div className="w-6 h-6 bg-gradient-to-r from-blue-500 to-cyan-500 rounded-full flex items-center justify-center flex-shrink-0">

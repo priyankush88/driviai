@@ -3,7 +3,7 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Mail, Phone, Award, Users, Lightbulb, GraduationCap } from "lucide-react";
 import { Link } from "wouter";
 import AIBackground from "@/components/ui/ai-background";
-import founderPhoto from "@/assets/founder-photo.png";
+import businessPoster from "@assets/generated_images/AI_business_operations_poster_0bef7519.png";
 
 export default function About() {
   return (
@@ -13,29 +13,29 @@ export default function About() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h1 className="text-4xl md:text-5xl font-black text-white mb-6">
-              Meet Our <span className="text-drivi-orange font-black">Founder</span>
+              AI-Powered <span className="text-drivi-orange font-black">Business Solutions</span>
             </h1>
             <p className="text-xl text-gray-100 max-w-3xl mx-auto font-semibold">
-              Leading the digital transformation revolution for small and medium businesses
+              Transforming businesses across industries with intelligent automation and digital solutions
             </p>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="relative">
-              {/* Founder Ram Kamal Roy's professional photo */}
+              {/* AI Business Operations Poster */}
               <div className="bg-gradient-to-br from-drivi-blue to-drivi-light-blue rounded-2xl p-4 text-center shadow-2xl mt-0">
-                <div className="w-64 h-72 mx-auto rounded-xl mb-4 overflow-hidden border-4 border-white shadow-xl">
+                <div className="w-80 h-72 mx-auto rounded-xl mb-4 overflow-hidden border-4 border-white shadow-xl">
                   <img 
-                    src={founderPhoto} 
-                    alt="Ram Kamal Roy - Founder & CEO of Drivi.AI" 
-                    className="w-full h-full object-cover object-[center_10%]"
+                    src={businessPoster} 
+                    alt="AI-Powered Business Operations" 
+                    className="w-full h-full object-cover animate-pulse-slow"
                   />
                 </div>
                 <div className="text-white text-lg font-semibold mb-1">
-                  Ram Kamal Roy
+                  AI-Driven Business Solutions
                 </div>
                 <div className="text-blue-200 text-sm">
-                  Founder & CEO
+                  Transforming Industries with Intelligence
                 </div>
               </div>
               
@@ -58,17 +58,17 @@ export default function About() {
             </div>
 
             <div className="text-white space-y-6">
-              <h2 className="text-4xl font-black">About Our <span className="text-drivi-orange">Founder</span></h2>
+              <h2 className="text-4xl font-black">AI-Powered <span className="text-drivi-orange">Business Revolution</span></h2>
               
               <div className="space-y-4 text-lg text-gray-100 font-medium">
                 <p>
-                  Ram Kamal Roy, Founder of Drivi.AI, is on a mission to transform the way small and medium businesses grow by harnessing the lightning speed and intelligence of AI-enabled IT solutions.
+                  Drivi.AI harnesses the power of artificial intelligence to transform businesses across multiple industries - from retail and eCommerce to real estate and logistics. Our intelligent solutions adapt to your specific business needs and industry requirements.
                 </p>
                 <p>
-                  Hailing from Durgapur, Ram has always carried a deep passion for supporting local business communities and enabling them with world-class digital solutions. With nearly two decades of experience across leading organizations like ICICI, HSBC Technologies, Finastra, and Wipro Technologies, he has mastered the art of solving complex customer challenges by embedding AI into IT delivery models.
+                  Whether you're a retailer looking to optimize inventory, a restaurant wanting to streamline operations, or a logistics company needing route optimization, our AI-driven approach delivers measurable results. We combine cutting-edge technology with deep industry understanding to create solutions that actually work.
                 </p>
                 <p>
-                  Now, with Drivi.AI, he brings this expertise and enthusiasm to create an ecosystem where businesses don't just build websites or apps—they gain a trusted growth partner. His vision is simple yet powerful: to deliver fast, intelligent, and affordable IT solutions that unlock exponential opportunities for businesses and redefine their digital journey.
+                  Our mission is simple: to make advanced AI technology accessible and profitable for businesses of all sizes. We don't just build software - we create intelligent systems that grow with your business and continuously optimize performance based on real-world data.
                 </p>
               </div>
 
@@ -94,7 +94,7 @@ export default function About() {
                     Email Ram
                   </Button>
                 </a>
-                <a href="tel:8390388389">
+                <a href="tel:9832208259">
                   <Button variant="outline" className="border-2 border-drivi-orange text-drivi-orange hover:bg-drivi-orange hover:text-white transition-all duration-300">
                     <Phone className="mr-2 h-4 w-4" />
                     Call Direct

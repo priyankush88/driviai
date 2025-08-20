@@ -150,7 +150,7 @@ export default function Contact() {
                     </div>
                     <div>
                       <h4 className="font-semibold mb-1">Phone</h4>
-                      <p className="text-blue-100">8390388389</p>
+                      <p className="text-blue-100">9832208259 | 9614400500</p>
                       <p className="text-sm text-blue-200">Available 24/7 for urgent issues</p>
                     </div>
                   </div>
@@ -232,7 +232,7 @@ export default function Contact() {
                     <h4 className="font-bold text-red-700">Need Immediate Help?</h4>
                   </div>
                   <p className="text-red-600 mb-4">For urgent technical issues or emergencies</p>
-                  <a href="tel:8390388389">
+                  <a href="tel:9832208259">
                     <Button className="bg-red-500 hover:bg-red-600 text-white">
                       <Phone className="mr-2 h-4 w-4" />
                       Call Emergency Line
