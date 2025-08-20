@@ -23,18 +23,18 @@ export default function About() {
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div className="relative">
               {/* AI Business Operations Poster */}
-              <div className="bg-gradient-to-br from-drivi-blue to-drivi-light-blue rounded-2xl p-4 text-center shadow-2xl mt-0">
-                <div className="w-80 h-72 mx-auto rounded-xl mb-4 overflow-hidden border-4 border-white shadow-xl">
+              <div className="bg-gradient-to-br from-drivi-blue to-drivi-light-blue rounded-2xl p-6 text-center shadow-2xl mt-0">
+                <div className="w-full max-w-lg h-80 mx-auto rounded-xl mb-6 overflow-hidden border-4 border-white shadow-xl">
                   <img 
                     src={businessPoster} 
                     alt="AI-Powered Business Operations" 
-                    className="w-full h-full object-cover animate-pulse-slow"
+                    className="w-full h-full object-cover animate-pulse-slow hover:scale-105 transition-transform duration-300"
                   />
                 </div>
-                <div className="text-white text-lg font-semibold mb-1">
+                <div className="text-white text-xl font-bold mb-2">
                   AI-Driven Business Solutions
                 </div>
-                <div className="text-blue-200 text-sm">
+                <div className="text-blue-200 text-base">
                   Transforming Industries with Intelligence
                 </div>
               </div>
