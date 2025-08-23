@@ -35,10 +35,10 @@ export default function Home() {
               </h1>
               <div className="bg-orange-100 dark:bg-orange-900 border-2 border-orange-500 p-6 rounded-lg">
                 <p className="text-lg text-gray-900 dark:text-gray-100 leading-relaxed font-semibold">
-                  Transform your business with smart IT solutions and AI automation. We help small and medium businesses grow through innovative web design, billing software, inventory management, and 24/7 AI-powered support.
+                  Transform your business with smart <strong>AI solutions</strong> and <strong>affordable AI website development</strong>. We help small and medium businesses achieve rapid growth through innovative <strong>web design</strong>, <strong>business automation</strong>, billing software, inventory management, and <strong>24/7 AI-powered support</strong> - all at a <strong>reasonable budget</strong> that ensures maximum ROI.
                 </p>
                 <p className="text-base text-gray-700 dark:text-gray-300 mt-4 italic">
-                  Just insert 'reasonable budget' word in this section, else follow the below write up and take inputs from here.
+                  Get professional websites starting from ₹4,999 with <strong>fast prototype delivery</strong> in just 48 hours. No hidden costs, complete transparency.
                 </p>
               </div>
               <div className="flex flex-col gap-4 w-full max-w-md">
@@ -76,7 +76,7 @@ export default function Home() {
                 <div className="relative rounded-xl shadow-2xl w-full h-64 overflow-hidden">
                   <img 
                     src={goldenProcessor} 
-                    alt="Advanced AI Processor with Golden Light Effects" 
+                    alt="AI-powered IT solution processor chip - Advanced artificial intelligence technology for business automation and web development services" 
                     className="w-full h-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent"></div>
@@ -93,33 +93,67 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Growth Catalyst Section */}
-      <section className="drivi-section-light py-16">
+      {/* AI Consulting & Business Automation Section */}
+      <section className="drivi-section-light py-16" id="ai-consulting">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-4xl md:text-5xl font-black text-drivi-blue mb-6">
               "Not just an IT Startup, a <span className="text-drivi-orange">Growth Catalyst</span>."
             </h2>
+            <h3 className="text-2xl font-bold text-gray-800 dark:text-gray-200 mb-4">
+              Expert <span className="text-drivi-blue">AI Consulting</span> & <span className="text-drivi-orange">Business Automation</span> Services
+            </h3>
           </div>
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="space-y-6">
               <p className="text-lg text-gray-900 dark:text-gray-100">
-                At <span className="font-bold text-drivi-blue">Drivi.AI</span>, we help businesses grow faster than they ever imagined – by transforming their IT landscape with <span className="font-bold text-drivi-orange">AI-powered solutions</span>, digital innovation, and consultative expertise.
+                At <span className="font-bold text-drivi-blue">Drivi.AI</span>, we specialize in <strong>affordable AI website development</strong> and help businesses grow faster than they ever imagined – by transforming their IT landscape with <span className="font-bold text-drivi-orange">AI-powered solutions</span>, <strong>business automation</strong>, and expert <strong>AI consulting</strong> services.
               </p>
               <p className="text-lg text-gray-900 dark:text-gray-100">
-                We go <span className="font-bold">beyond technology delivery</span> – becoming a <span className="font-bold text-drivi-orange">true partner in business growth</span>. From building smart, AI-driven websites to optimizing operations, payments, customer engagement, and marketing, our solutions are designed to <span className="font-bold">scale your business at lightning speed</span> – all at a <span className="font-bold text-drivi-blue">budget-friendly approach</span> that ensures maximum ROI.
+                We go <span className="font-bold">beyond technology delivery</span> – becoming a <span className="font-bold text-drivi-orange">true partner in business growth</span>. From building smart, AI-driven websites with <strong>fast prototype delivery</strong> to optimizing operations, payments, customer engagement, and marketing automation, our <strong>24/7 support AI solutions</strong> are designed to <span className="font-bold">scale your business at lightning speed</span> – all at a <span className="font-bold text-drivi-blue">reasonable budget</span> that ensures maximum ROI.
               </p>
+              
+              <div className="bg-blue-50 dark:bg-blue-900 p-6 rounded-lg border-l-4 border-blue-500">
+                <h4 className="text-xl font-bold text-drivi-blue mb-3">Core AI Solutions & Services:</h4>
+                <ul className="space-y-2 text-gray-800 dark:text-gray-200">
+                  <li className="flex items-center">
+                    <span className="text-green-500 mr-2">✓</span>
+                    <strong>AI Consulting</strong> - Strategic guidance for business automation
+                  </li>
+                  <li className="flex items-center">
+                    <span className="text-green-500 mr-2">✓</span>
+                    <strong>Web Design</strong> - Professional, responsive websites
+                  </li>
+                  <li className="flex items-center">
+                    <span className="text-green-500 mr-2">✓</span>
+                    <strong>Business Automation</strong> - Streamline operations with AI
+                  </li>
+                  <li className="flex items-center">
+                    <span className="text-green-500 mr-2">✓</span>
+                    <strong>Fast Prototype Delivery</strong> - 48-hour turnaround
+                  </li>
+                </ul>
+              </div>
             </div>
             <div className="bg-drivi-blue text-white p-8 rounded-2xl shadow-xl">
               <h3 className="text-2xl font-bold mb-6">Business Services Priority</h3>
               <div className="space-y-4">
                 <div className="flex items-center">
                   <div className="w-8 h-8 bg-drivi-orange rounded-full flex items-center justify-center text-white font-bold mr-4">1</div>
-                  <span className="text-lg">AI-Consulting</span>
+                  <Link href="/services#ai-consulting" className="text-lg hover:text-drivi-orange transition-colors">
+                    <strong>AI Consulting Services</strong> - Strategic automation guidance
+                  </Link>
                 </div>
                 <div className="flex items-center">
                   <div className="w-8 h-8 bg-drivi-orange rounded-full flex items-center justify-center text-white font-bold mr-4">2</div>
-                  <span className="text-lg">Customized Solution for your Business to Grow</span>
+                  <Link href="/services#web-design" className="text-lg hover:text-drivi-orange transition-colors">
+                    <strong>Custom Web Design Solutions</strong> for Business Growth
+                  </Link>
+                </div>
+                <div className="mt-6">
+                  <Link href="/services" className="inline-block bg-drivi-orange hover:bg-orange-600 text-white px-6 py-3 rounded-lg font-bold transition-colors">
+                    Explore All Our Services →
+                  </Link>
                 </div>
               </div>
             </div>
@@ -128,8 +162,16 @@ export default function Home() {
       </section>
 
       {/* Quick Stats Section */}
-      <section className="drivi-section-dark py-16">
+      <section className="drivi-section-dark py-16" id="business-results">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold text-white mb-4">
+              Proven <span className="text-drivi-orange">Business Growth Results</span>
+            </h2>
+            <h3 className="text-xl text-gray-300">
+              Real metrics from our AI consulting and web design projects
+            </h3>
+          </div>
           <div className="grid md:grid-cols-4 gap-8 text-center">
             <div className="text-white">
               <Target className="h-12 w-12 mx-auto mb-4 text-drivi-orange" />
@@ -290,19 +332,30 @@ export default function Home() {
             <Link href="/contact">
               <Button className="drivi-gradient-button text-lg px-10 py-4">
                 <Phone className="mr-2 h-5 w-5" />
-                Schedule Call with Drivi.AI Team
+                Schedule Free AI Consulting Call
               </Button>
             </Link>
             <Link href="/testimonials">
               <Button variant="outline" className="border-2 border-drivi-orange text-drivi-orange hover:bg-drivi-orange hover:text-white text-lg px-10 py-4 transition-all duration-300">
-                See What Clients Say
+                View Client Success Stories
               </Button>
             </Link>
           </div>
-          <div className="mt-8">
+          <div className="mt-8 space-y-4">
             <p className="text-lg text-gray-900 dark:text-gray-100 font-semibold">
-              Ready to work with Drivi.AI?
+              Ready to transform your business with AI solutions?
             </p>
+            <div className="flex flex-wrap justify-center gap-4 text-sm">
+              <Link href="/about" className="text-drivi-blue hover:text-drivi-orange font-semibold transition-colors">
+                Learn About Our AI Expertise →
+              </Link>
+              <Link href="/faq" className="text-drivi-blue hover:text-drivi-orange font-semibold transition-colors">
+                View Frequently Asked Questions →
+              </Link>
+              <Link href="/why-choose-us" className="text-drivi-blue hover:text-drivi-orange font-semibold transition-colors">
+                Why Choose Drivi.AI →
+              </Link>
+            </div>
           </div>
         </div>
       </section>
